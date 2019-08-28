@@ -11,7 +11,7 @@ We today are here with a solution that is paper bags.We are here with a this pro
 
 ## General manufacturing process
 The required raw material is in the form of roll the cutting of the roll is done by the automatic paper bag making machine
-according to their size and pressing of different size is done through the automatic paper bag machine with the help of gum and chemicals.Then side grinding of paper is done.Then the process of printing is done.The process of printing is done and after that punching of holes is done and after that string is tied in these holes and at last and at last they are tested for busting pressure and packing is done.
+according to their size and pressing of different size is done through the automatic paper bag machine with the help of gum and chemicals.Then side grinding of paper is done.Then the process of printing is done.The process of printing is done and after that punching of holes is done and after that string is tied in these holes and at last and at last they are tested for busting pressure and packing is done.[1]
 ![paper bag machine using a roll](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-1.jpg)
 
 ## Manufacturing Process
@@ -23,10 +23,11 @@ according to their size and pressing of different size is done through the autom
 |Paper grinding|
 |Punching|
 |Testing|
-|Packing|
+|Packing|[1]
 ## Raw material requirements
-Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.
+Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.[2]
 ## Manufacturing process
-The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle.
+The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle.[2]
+![paper bag machine](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-2.jpeg)
 ## Conclusion
-only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.
+only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[2]
