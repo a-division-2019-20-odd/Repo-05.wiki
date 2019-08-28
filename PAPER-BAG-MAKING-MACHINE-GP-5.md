@@ -24,3 +24,8 @@ according to their size and pressing of different size is done through the autom
 |Testing|
 |Packing|
 ## Raw material requirements
+Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.
+## Manufacturing process
+The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle
+## Conclusion
+only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation
