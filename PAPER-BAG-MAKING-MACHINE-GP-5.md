@@ -12,6 +12,7 @@ We today are here with a solution that is paper bags.We are here with a this pro
 ## General manufacturing process
 The required raw material is in the form of roll the cutting of the roll is done by the automatic paper bag making machine
 according to their size and pressing of different size is done through the automatic paper bag machine with the help of gum and chemicals.Then side grinding of paper is done.Then the process of printing is done.The process of printing is done and after that punching of holes is done and after that string is tied in these holes and at last and at last they are tested for busting pressure and packing is done.
+![paper bag machine using a roll](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-1.jpg)
 
 
 ## Manufacturing Process
