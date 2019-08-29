@@ -1,10 +1,10 @@
-_**# PAPER BAG MACKING MACHINE**_
+_**# PAPER BAG MAKING MACHINE**_
 
 ## INTRODUCTION
 A paper bag making machine is a state of the art machine that gathers, folds, stamps, and processes papers to produce clean paper bags.
 These paper bags are for use in the packaging of goods in various industries such as food, pharmaceutical products, grocery, and baking industries etc[1].
 ## MOTIVATION
-   ###   In day to day life plastic bags are increasing at a very high rate and we have become addicted to them but we have failed to recognize the effects due to it hence we just wanna mention some of the effects.
+   ###   In day to day life plastic bags are increasing at a very high rate and we have become addicted to them but we have failed to recognize the effects due to it hence we just want to mention some of the effects.
 ### 1.Fertility of soil is losing.
 ### 2.Drainage system are blocked.
 ### 3.Aquatic terrestrial animals are most affected etc. 
@@ -86,6 +86,13 @@ Its construction design is stiffly carried out.
 The slower the speed of production.
 It requires constant human supervision especially for controlling the input parameters.
 The above shortcomings though shouldn’t prevent you from acquiring such a machine.
+## Parts of paper bag making machine
+### I. Paper bag making machine structure
+The structure of the machine is the outward design and appearance of the system.
+The arrangement usually assumes a predetermined shape and size.
+While it isn’t easy to indeed state the exact specific shape of a machine, the size is very evident.
+Meaning that looking at the size of the paper bag making machine structure you can surely reveal the overall size of the device.
+Consequently, the machine is either large, medium or small size.
 
 ## Manufacturing Process
 
