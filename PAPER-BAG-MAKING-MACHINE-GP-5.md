@@ -66,6 +66,27 @@ They are made of stainless steel to eliminate rusting and corrosion.
 The machine length and width varies depending on the dimension of the machine whether large, medium or small size.
 It consumes little amount of power.
 
+## c) Manual Paper Bag Making Machine
+Just like the other previous paper bag making machines, manually operated types are also available.
+The only difference is that this machine manually operates and it requires continued human supervision to ascertain its operations.
+However, it doesn’t mean that it’s difficult to operate.
+After all, it was among the earliest inventions, and therefore it was built using quality and stable materials.
+It costs less compared to the automatic and semi-automatic paper bag making machines.
+So it would be suitable for a startup company or business to aid in cutting down costs.
+## The features of the manually operated paper bag making machine include:
+
+It’s durable.
+It has got a reliable and smooth operation.
+It often requires low maintenance and servicing.
+Most of these machines work with an electric voltage of approximately 240 V.
+An average one has got a capacity of producing 50 – 60 bags per hour.
+The maximum bag width of bags produced is about 100 -200 mm.
+The maximum length of the bags is approximately 100 – 200 mm.
+Its construction design is stiffly carried out.
+## The significant reservations about the manually operated paper bag making machines are:
+The slower the speed of production.
+It requires constant human supervision especially for controlling the input parameters.
+The above shortcomings though shouldn’t prevent you from acquiring such a machine.
 
 ## Manufacturing Process
 
