@@ -45,6 +45,27 @@ It only requires an operators involvement to refill the raw materials, collect t
 ## Disadvantage of Fully Automatic Paper Bag Making Machine
 The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.
 
+## Semi automated paper bag making machune
+In simple terms, a semi-automatic machine control process isn’t wholly automatic like the fully automatic machine but borrows some aspect from the manual system.
+Despite all that, this kind of operation doesn’t mean that it isn’t right – not at all.
+A semi-automatic paper bag making machine would also promptly serve your needs and run properly.
+Most users nowadays prefer the semi-automatic machine due to its relatively lower cost compared to the fully automatic one.
+
+The features of these machines are also eye-catching as well.
+Robust construction to ensure little vibration.
+It smoothly varies the sizes of the paper bags to be produced.
+They have got correct dimensions.
+Quick and easy operational adjustment since the raw papers is appropriately fit in.
+It’s fitted with one size plate and one size gear for a single size of the paper bag.
+Longer durability
+Semi-automatic machines come in various sizes, ie. The large, medium and small size.
+Require little maintenance and therefore saves you expenses.
+They come with different size plates and gears. The satchel bags are also acquirable.
+It boasts of a high-speed production of paper bags.
+They are made of stainless steel to eliminate rusting and corrosion.
+The machine length and width varies depending on the dimension of the machine whether large, medium or small size.
+It consumes little amount of power.
+
 
 ## Manufacturing Process
 
