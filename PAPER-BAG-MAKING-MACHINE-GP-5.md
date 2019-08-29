@@ -35,23 +35,22 @@ Color mark tracking system – this function ensures that the paper bags cutting
 Dense designed mechanical transmission -this kind of design ensures that the material is stably passed, improves the mechanical properties and producing clean paper bags with superior appearance.
 Furthermore, these kinds of machines are entirely automatic.
 It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.
-## Advantages of automatic paper bag making machine
+### Advantages of automatic paper bag making machine
 1.Independent operations
 2.Portability
 3.Longer life span
 4.Countinuous and quick operations
 5.Presice gathering and folding
 
-## Disadvantage of Fully Automatic Paper Bag Making Machine
+### Disadvantage of Fully Automatic Paper Bag Making Machine
 The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.
 
-## Semi automated paper bag making machune
+## Semi automated paper bag making machine
 In simple terms, a semi-automatic machine control process isn’t wholly automatic like the fully automatic machine but borrows some aspect from the manual system.
 Despite all that, this kind of operation doesn’t mean that it isn’t right – not at all.
 A semi-automatic paper bag making machine would also promptly serve your needs and run properly.
 Most users nowadays prefer the semi-automatic machine due to its relatively lower cost compared to the fully automatic one.
-
-The features of these machines are also eye-catching as well.
+### The features of these machines are as follows
 Robust construction to ensure little vibration.
 It smoothly varies the sizes of the paper bags to be produced.
 They have got correct dimensions.
@@ -73,7 +72,7 @@ However, it doesn’t mean that it’s difficult to operate.
 After all, it was among the earliest inventions, and therefore it was built using quality and stable materials.
 It costs less compared to the automatic and semi-automatic paper bag making machines.
 So it would be suitable for a startup company or business to aid in cutting down costs.
-## The features of the manually operated paper bag making machine include:
+ ### The features of the manually operated paper bag making machine include:
 
 It’s durable.
 It has got a reliable and smooth operation.
@@ -83,7 +82,7 @@ An average one has got a capacity of producing 50 – 60 bags per hour.
 The maximum bag width of bags produced is about 100 -200 mm.
 The maximum length of the bags is approximately 100 – 200 mm.
 Its construction design is stiffly carried out.
-## The significant reservations about the manually operated paper bag making machines are:
+### The significant reservations about the manually operated paper bag making machines are:
 The slower the speed of production.
 It requires constant human supervision especially for controlling the input parameters.
 The above shortcomings though shouldn’t prevent you from acquiring such a machine.
