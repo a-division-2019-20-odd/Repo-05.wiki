@@ -26,7 +26,15 @@ These machines belong to the following categories:
 ## a) Fully Automatic Paper Bag Making Machine
 A fully automatic paper bag making machine is a unique brand of device.
 Indeed it’s the modern machine that manufacturers developed to solve problems earlier associated with the other systems.
-For this one, almost all its operations are automated to work efficiently.
+For this one, almost all its operations are automated to work efficiently.This kind of operational basis makes it suitable for accurately gathering the raw materials, folding them, stamping and finally processing the elements at high speed.
+This machine is built using leading modern technology to optimize its performance.
+Taking for example:
+The machinery has got a touch screen and PC control system indicating that the machine shows the real time progress of the work.
+Programmed counting system- the machine has got an automatic counting provision. So once the user inputs the number, the device ejects out the right quantity of paper bags set from the system.
+Color mark tracking system – this function ensures that the paper bags cutting is precise in a form pattern after printing.
+Dense designed mechanical transmission -this kind of design ensures that the material is stably passed, improves the mechanical properties and producing clean paper bags with superior appearance.
+Furthermore, these kinds of machines are entirely automatic.
+It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.
 
 ## Manufacturing Process
 
