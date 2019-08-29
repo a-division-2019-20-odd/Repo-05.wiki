@@ -35,6 +35,16 @@ Color mark tracking system – this function ensures that the paper bags cutting
 Dense designed mechanical transmission -this kind of design ensures that the material is stably passed, improves the mechanical properties and producing clean paper bags with superior appearance.
 Furthermore, these kinds of machines are entirely automatic.
 It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.
+## Advantages of automatic paper bag making machine
+1.Independent operations
+2.Portability
+3.Longer life span
+4.Countinuous and quick operations
+5.Presice gathering and folding
+
+## Disadvantage of Fully Automatic Paper Bag Making Machine
+The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.
+
 
 ## Manufacturing Process
 
