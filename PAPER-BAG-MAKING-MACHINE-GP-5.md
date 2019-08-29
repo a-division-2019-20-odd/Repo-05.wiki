@@ -1,7 +1,9 @@
 _**# PAPER BAG MACKING MACHINE**_
 
 ## INTRODUCTION
-
+A paper bag making machine is a state of the art machine that gathers, folds, stamps, and processes papers to produce clean paper bags.
+These paper bags are for use in the packaging of goods in various industries such as food, pharmaceutical products, grocery, and baking industries.
+## MOTIVATION
    ###   In day to day life plastic bags are increasing at a very high rate and we have become addicted to them but we have failed to recognize the effects due to it hence we just wanna mention some of the effects.
 ### 1.Fertility of soil is losing.
 ### 2.Drainage system are blocked.
