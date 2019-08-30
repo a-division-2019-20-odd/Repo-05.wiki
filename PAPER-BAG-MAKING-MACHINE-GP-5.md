@@ -86,7 +86,12 @@ Its construction design is stiffly carried out.
 The slower the speed of production.
 It requires constant human supervision especially for controlling the input parameters.
 The above shortcomings though shouldn’t prevent you from acquiring such a machine.
+
+## Raw material requirements
+Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.[3]
+
 ## Parts of paper bag making machine
+
 ### I. Paper bag making machine structure
 The structure of the machine is the outward design and appearance of the system.
 The arrangement usually assumes a predetermined shape and size.
@@ -149,6 +154,21 @@ Pneumatic or servo systems may drive the punctures, but they can as well rely on
 ### VII. Break off & Gluing Section
 Gluing section is also another crucial segment of the device.
 At the gluing sections, a combination of valves spread an adhesive uniformly onto the bottom ends of each paper bags.
+
+## Manufacturing process
+The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle.[3]
+![paper bag machine](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-2.jpeg)                 fig-2[5]Paper bag making machine
+
+## Manufacturing Process
+
+|Raw material(paper roll)|
+|------------------------|
+|Cutting through automated machine|                                              
+|Stereo pressing with the help of gum and chemical|
+|Paper grinding|
+|Punching|
+|Testing|
+|Packing|[2]
 
 ## How Paper Bag Making Machine Works
 The operational basis of paper bag making machine is quite simple and direct.
@@ -218,11 +238,9 @@ At this point, the stacker stacks the many pieces together and later transports 
 |Punching|
 |Testing|
 |Packing|[2]
-## Raw material requirements
-Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.[3]
-## Manufacturing process
-The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle.[3]
-![paper bag machine](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-2.jpeg)                 fig-2[5]Paper bag making machine
+
+
+
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
 
