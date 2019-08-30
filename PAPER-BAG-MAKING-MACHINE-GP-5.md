@@ -106,6 +106,50 @@ In most cases, the servo motors drive the rollers.
 The rollers require high velocity, acceleration and deceleration, and superior accuracy.
 Feeding is usually a recurrent process; hence other operations such as sealing and cutting happens once the supplying process is complete.
 
+### III. Forming section
+Once you have filled the raw materials, they in feed rollers supply them to the feeders.
+The feeders concurrently provide these materials to the sealers and cutters again.
+Feeders ensure the right feeding of the correct bag sizes appropriately.
+Also, they work together with the print mark sensors for accurate supplying of the printed web.
+The materials undergo the forming process only when the feeding has come to an end.
+Afterward, the temperature sensitive sealing elements come into contact with the films for some time to seal the material.
+The temperature and time at which the sealing occurs mostly depend on the type of the substance.
+The sealing element alignment you shall use largely depends on the sealing preferred by the bag designers.
+The cutters only start to function when you have finished the feeding cycle.
+ In most cases, the sealers and cutters operate at the same time.
+You will notice the cutters together with the sealers all move in a vertical direction during this stage.
+From this motion, the bags get cut or sealed.
+Other extra operations depending on the design of the bag again do occur during the forming process.
+They include a hole and handle punching, tamper proof sealing, spouting and caping — the auxiliary accessories attached to the machine perform these operations.
+
+### IV. Control unit
+Control unit is the main section from which the machine is controlled or driven.
+This part is essential to the whole operational basis of the device.
+Due to that, the machine’s control must be of better technological capability.
+The control unit comprises of the touch screen display, mainframe servo motor control.
+From the touch screen display, you can set different operational parameters such as bag length, the speed of the machine, etc.
+Additionally, the touch screen display is the part where you can monitor the manufacturing process.
+
+### V. Discharge rack part
+Now the discharge rack part is the ultimate end section of the machine.
+The rack part comprises of the stacker or a conveyor belt.
+The rack parts are usually of different configurations depending on the machine design.
+For some machines, each bag is stacked into one compartment by the belt and transmitted downstream in stacks.
+While in other devices an operator is needed to eject the stacks physically.
+In other machines, the rack part discharges each bag into the next device.
+
+### VI. Puncture part
+The puncture part is the segment in the machinery whereby the paper bag punctures introduces holes onto the bag.
+There are two common types of perforations namely the shaft and handle.
+Check out for the hole or handle punctures between the feeder sections.
+As we earlier mentioned, hoe/handle punctures are some of the additional accessories.
+Others include zippers, tamper-proof sealers, etc. also the positions of the accessories depends on their functions.
+Pneumatic or servo systems may drive the punctures, but they can as well rely on other systems.
+
+### VII. Break off & Gluing Section
+Gluing section is also another crucial segment of the device.
+At the gluing sections, a combination of valves spread an adhesive uniformly onto the bottom ends of each paper bags.
+
 
 ## Manufacturing Process
 
