@@ -94,6 +94,19 @@ While it isn’t easy to indeed state the exact specific shape of a machine, the
 Meaning that looking at the size of the paper bag making machine structure you can surely reveal the overall size of the device.
 Consequently, the machine is either large, medium or small size.
 
+### II. Material feeding part
+Material feeding section is the entry point of the raw materials into the machice.
+The paper bag making process involves passing a roll of the film via an intertwined operation including heating, sealing, cutting and combing.
+The feeder roll is responsible for moving the film throughout the machine.
+The material passes through the infeed into the feeder section.
+The feeder rollers comprise of dual rubber lining which presses against each other by the action of pneumatic cylinders.
+In the process of work the material sticks in between the rollers.
+These gear coupled rollers move in opposite directions by the effect of a motor.
+In most cases, the servo motors drive the rollers.
+The rollers require high velocity, acceleration and deceleration, and superior accuracy.
+Feeding is usually a recurrent process; hence other operations such as sealing and cutting happens once the supplying process is complete.
+
+
 ## Manufacturing Process
 
 |Raw material(paper roll)|
