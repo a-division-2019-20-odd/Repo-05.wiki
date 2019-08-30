@@ -45,8 +45,8 @@ It only requires an operators involvement to refill the raw materials, collect t
 1.Independent operations
 2.Portability
 3.Longer life span
-4.Countinuous and quick operations
-5.Presice gathering and folding[1]
+4.Continuous and quick operations
+5.Precise gathering and folding[1]
 
 ### Disadvantage of Fully Automatic Paper Bag Making Machine
 The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.[1]
@@ -109,10 +109,10 @@ Meaning that looking at the size of the paper bag making machine structure you c
 Consequently, the machine is either large, medium or small size.
 
 ### II. Material feeding part
-Material feeding section is the entry point of the raw materials into the machice.
+Material feeding section is the entry point of the raw materials into the machine.
 The paper bag making process involves passing a roll of the film via an intertwined operation including heating, sealing, cutting and combing.
 The feeder roll is responsible for moving the film throughout the machine.
-The material passes through the infeed into the feeder section.
+The material passes through the in-feed into the feeder section.
 The feeder rollers comprise of dual rubber lining which presses against each other by the action of pneumatic cylinders.
 In the process of work the material sticks in between the rollers.
 These gear coupled rollers move in opposite directions by the effect of a motor.
