@@ -11,15 +11,20 @@ These paper bags are for use in the packaging of goods in various industries suc
 
 We today are here with a solution that is paper bags.We are here with a this project ,this project is based on the reuse of papers for manufacturing paper bags instead of using recycled papers.It also aims on switching tradition manual method of paper bag manufacturing to low cost semi automated system in order to achieve the mass production of paper bags through automation due mass production, the cost of the final bags is expected to be low as compared to the paper bags available in the markets made by traditional manual method.[2]
 
+***
+
 ## General manufacturing process
 The required raw material is in the form of roll the cutting of the roll is done by the automatic paper bag making machine
 according to their size and pressing of different size is done through the automatic paper bag machine with the help of gum and chemicals.Then side grinding of paper is done.Then the process of printing is done.The process of printing is done and after that punching of holes is done and after that string is tied in these holes and at last and at last they are tested for busting pressure and packing is done.[2]
 
 ![paper bag making machine using a roll](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-1.jpg)   
  FIG-1[4]Paper bag making machine using roll
+
+***
+
  ## Classification of Paper Bag Making Machines
 Due to the versatility nature of the paper bag making machines, they are available in different types.
-Interestingly, each type of machine does a specific job of producing a single variety of bag since each can only work with a particular kind of raw material.
+Interestingly, each type of machine does a specific job of producing a single variety of bag since each can only work with a particular kind of raw material.[1]
 
 These machines belong to the following categories:
 
@@ -34,22 +39,24 @@ Programmed counting system- the machine has got an automatic counting provision.
 Color mark tracking system – this function ensures that the paper bags cutting is precise in a form pattern after printing.
 Dense designed mechanical transmission -this kind of design ensures that the material is stably passed, improves the mechanical properties and producing clean paper bags with superior appearance.
 Furthermore, these kinds of machines are entirely automatic.
-It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.
+It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.[1]
+
 ### Advantages of automatic paper bag making machine
 1.Independent operations
 2.Portability
 3.Longer life span
 4.Countinuous and quick operations
-5.Presice gathering and folding
+5.Presice gathering and folding[1]
 
 ### Disadvantage of Fully Automatic Paper Bag Making Machine
-The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.
+The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.[1]
 
 ## Semi automated paper bag making machine
 In simple terms, a semi-automatic machine control process isn’t wholly automatic like the fully automatic machine but borrows some aspect from the manual system.
 Despite all that, this kind of operation doesn’t mean that it isn’t right – not at all.
 A semi-automatic paper bag making machine would also promptly serve your needs and run properly.
-Most users nowadays prefer the semi-automatic machine due to its relatively lower cost compared to the fully automatic one.
+Most users nowadays prefer the semi-automatic machine due to its relatively lower cost compared to the fully automatic one.[1]
+
 ### The features of these machines are as follows
 Robust construction to ensure little vibration.
 It smoothly varies the sizes of the paper bags to be produced.
@@ -63,7 +70,7 @@ They come with different size plates and gears. The satchel bags are also acquir
 It boasts of a high-speed production of paper bags.
 They are made of stainless steel to eliminate rusting and corrosion.
 The machine length and width varies depending on the dimension of the machine whether large, medium or small size.
-It consumes little amount of power.
+It consumes little amount of power.[1]
 
 ## c) Manual Paper Bag Making Machine
 Just like the other previous paper bag making machines, manually operated types are also available.
@@ -71,9 +78,9 @@ The only difference is that this machine manually operates and it requires conti
 However, it doesn’t mean that it’s difficult to operate.
 After all, it was among the earliest inventions, and therefore it was built using quality and stable materials.
 It costs less compared to the automatic and semi-automatic paper bag making machines.
-So it would be suitable for a startup company or business to aid in cutting down costs.
- ### The features of the manually operated paper bag making machine include:
+So it would be suitable for a startup company or business to aid in cutting down costs.[1]
 
+ ### The features of the manually operated paper bag making machine include:
 It’s durable.
 It has got a reliable and smooth operation.
 It often requires low maintenance and servicing.
@@ -85,7 +92,9 @@ Its construction design is stiffly carried out.
 ### The significant reservations about the manually operated paper bag making machines are:
 The slower the speed of production.
 It requires constant human supervision especially for controlling the input parameters.
-The above shortcomings though shouldn’t prevent you from acquiring such a machine.
+The above shortcomings though shouldn’t prevent you from acquiring such a machine.[1]
+
+***
 
 ## Raw material requirements
 Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.[3]
@@ -153,11 +162,15 @@ Pneumatic or servo systems may drive the punctures, but they can as well rely on
 
 ### VII. Break off & Gluing Section
 Gluing section is also another crucial segment of the device.
-At the gluing sections, a combination of valves spread an adhesive uniformly onto the bottom ends of each paper bags.
+At the gluing sections, a combination of valves spread an adhesive uniformly onto the bottom ends of each paper bags.[1]
+
+***
 
 ## Manufacturing process
 The whole process involved in the manufacturing of paper bags is automatic,starting with printing and ending with stacking up of finished bags .The paper roll is initially cut into proper width are fed into the printing unit first.After the printing is denothe roll goes into the bag making section were it is folded,pasted,sheared and stacked.The bags will be plain bags or sachetted bags with folds in the middle.[3]
 ![paper bag machine](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/img-2.jpeg)                 fig-2[5]Paper bag making machine
+
+***
 
 ## Manufacturing Process
 
@@ -169,6 +182,8 @@ The whole process involved in the manufacturing of paper bags is automatic,start
 |Punching|
 |Testing|
 |Packing|[2]
+
+***
 
 ## How Paper Bag Making Machine Works
 The operational basis of paper bag making machine is quite simple and direct.
@@ -226,24 +241,14 @@ The valve bag and single bottom bags are very suitable for pasting.
 
 ### Step 7: Finished Bag
 After all the process is complete, the bags get transferred to the stacker.
-At this point, the stacker stacks the many pieces together and later transports them to the conveyor.
-
-## Manufacturing Process
-
-|Raw material(paper roll)|
-|------------------------|
-|Cutting through automated machine|                                              
-|Stereo pressing with the help of gum and chemical|
-|Paper grinding|
-|Punching|
-|Testing|
-|Packing|[2]
-
-
+At this point, the stacker stacks the many pieces together and later transports them to the conveyor.[1]
+***
 
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
 
+
+***
 
 ## Reference
 1.http://ijarece.org/wp-content/uploads/2016/02/IJARECE-VOL-5-ISSUE-1-147-150.pdf
@@ -251,3 +256,4 @@ only few machine are mentioned in the profile although many machine manufacturer
 3.Paper_Bags_and_Pouches.pdf
 4.fully automatic paper bag making machine,indiamart.com,  [FIG-1](https://www.indiamart.com/proddetail/fully-automatic-paper-bag-making-machine-13195265448.html) 
 5.Paper Bag Making Machine[FIG-2](https://in.all.biz/paper-bag-making-machine-g85392)
+***
