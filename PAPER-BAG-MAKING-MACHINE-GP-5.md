@@ -246,7 +246,7 @@ only few machine are mentioned in the profile although many machine manufacturer
 
 
 ## Reference
-1.
+1.http://ijarece.org/wp-content/uploads/2016/02/IJARECE-VOL-5-ISSUE-1-147-150.pdf
 2.PE0153.pdf
 3.Paper_Bags_and_Pouches.pdf
 4.fully automatic paper bag making machine,indiamart.com,  [FIG-1](https://www.indiamart.com/proddetail/fully-automatic-paper-bag-making-machine-13195265448.html) 
