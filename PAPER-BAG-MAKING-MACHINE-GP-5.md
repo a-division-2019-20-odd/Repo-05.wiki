@@ -80,6 +80,20 @@ After all, it was among the earliest inventions, and therefore it was built usin
 It costs less compared to the automatic and semi-automatic paper bag making machines.
 So it would be suitable for a startup company or business to aid in cutting down costs.[1]
 
+### The features of the manually operated paper bag making machine include:
+* It’s durable.
+* It has got a reliable and smooth operation.
+* It often requires low maintenance and servicing.
+* Most of these machines work with an electric voltage of approximately 240 V.
+* An average one has got a capacity of producing 50 – 60 bags per hour.
+* The maximum bag width of bags produced is about 100 -200 mm.
+* The maximum length of the bags is approximately 100 – 200 mm.
+* Its construction design is stiffly carried out.
+ ### The significant reservations about the manually operated paper bag making machines are:
+* The slower the speed of production.
+* It requires constant human supervision especially for controlling the input parameters.
+* The above shortcomings though shouldn’t prevent you from acquiring such a machine.[1]
+
 ## d) Square Bottom Paper Bag Making Machine
 Square bottom paper bag making machine is a versatile machine that uses rolling paper as a raw material.
 It produces 100 percent biodegradable paper bags for shopping and food handling.
@@ -112,22 +126,6 @@ The improvement on this is the punched handle.
 ## g) Hexagonal Bottom Paper Bag Making Machine
 Hexagonal bottom paper bag making machine produces a uniquely hexagonally shaped bottom paper bags.
 Now those are the major classes of the papermaking machines.
-
- ### The features of the manually operated paper bag making machine include:
-* It’s durable.
-* It has got a reliable and smooth operation.
-* It often requires low maintenance and servicing.
-* Most of these machines work with an electric voltage of approximately 240 V.
-* An average one has got a capacity of producing 50 – 60 bags per hour.
-* The maximum bag width of bags produced is about 100 -200 mm.
-* The maximum length of the bags is approximately 100 – 200 mm.
-* Its construction design is stiffly carried out.
- ### The significant reservations about the manually operated paper bag making machines are:
-* The slower the speed of production.
-* It requires constant human supervision especially for controlling the input parameters.
-* The above shortcomings though shouldn’t prevent you from acquiring such a machine.[1]
-
-***
 
 ## Raw material requirements
 Paper bags can be manufactured by different varieties of papers ranging from 44 GSM (grams per square metre) to 160 GSM burst factor ranging from 2 to 30.Besides Kraft paper,Wrapper paper,Art paper,Butter paper,Wax coated paper also can be used to manufacture paper bags.[3]
