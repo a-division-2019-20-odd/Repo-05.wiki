@@ -80,6 +80,39 @@ After all, it was among the earliest inventions, and therefore it was built usin
 It costs less compared to the automatic and semi-automatic paper bag making machines.
 So it would be suitable for a startup company or business to aid in cutting down costs.[1]
 
+## d) Square Bottom Paper Bag Making Machine
+Square bottom paper bag making machine is a versatile machine that uses rolling paper as a raw material.
+It produces 100 percent biodegradable paper bags for shopping and food handling.
+If you may be wondering, this is the machine responsible for making those paper bags with the square bottoms.
+The good news about this machine is its flexibility in incorporating several techniques during its operations such including:
+* Side gluing
+* Roll folding
+* Bottom folding
+* Bottom gluing
+* Bottom forming
+* Roll paper cutting, etc.
+Most of these machines are automatic meaning that it’s operated and controlled via a computerized programmable system incorporated with a servo motor.
+Together with a touch screen display beside it can produce various specifications of paper bags.
+### Features of Square Bottom Paper Bag Making Machine
+* Touch screen interface to display the progress of the operations.
+* It is fitted with servo motor drive to drive the machine faster and smoothly.
+* Durable and saves on energy.
+* Material lifting regulated with a pneumatic lift structure.
+* This device has an Accurate and automatic lubricating oil supply.
+
+## e) Square Bottom with Double Layer Paper Rolls Making Machine
+The square bottom with double layer paper machine is a very similar one to the square bottom paper constructing the appliance.
+The only difference is that this machinery produces the paper bags but with an apparent double layer square bottom.
+All other machine parameters such as the control systems are quite similar.
+
+## f) Square Bottom with Handle Punching Paper Bag Making Machine
+The square bottom with handle punching paper bag making machine is another device which would produce square-bottomed paper bags.
+The improvement on this is the punched handle.
+
+## g) Hexagonal Bottom Paper Bag Making Machine
+Hexagonal bottom paper bag making machine produces a uniquely hexagonally shaped bottom paper bags.
+Now those are the major classes of the papermaking machines.
+
  ### The features of the manually operated paper bag making machine include:
 * It’s durable.
 * It has got a reliable and smooth operation.
