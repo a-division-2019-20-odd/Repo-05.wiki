@@ -42,14 +42,14 @@ Furthermore, these kinds of machines are entirely automatic.
 It only requires an operators involvement to refill the raw materials, collect the end products and key in the commands.[1]
 
 ### Advantages of automatic paper bag making machine
-1.Independent operations
-2.Portability
-3.Longer life span
-4.Continuous and quick operations
-5.Precise gathering and folding[1]
+* Independent operations
+* Portability
+* Longer life span
+* Continuous and quick operations
+* Precise gathering and folding[1]
 
 ### Disadvantage of Fully Automatic Paper Bag Making Machine
-The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.[1]
+* The most significant let down for this machine is the initial high costs which may subsequently make it generally expensive to purchase and run.[1]
 
 ## Semi automated paper bag making machine
 In simple terms, a semi-automatic machine control process isn’t wholly automatic like the fully automatic machine but borrows some aspect from the manual system.
@@ -58,19 +58,19 @@ A semi-automatic paper bag making machine would also promptly serve your needs a
 Most users nowadays prefer the semi-automatic machine due to its relatively lower cost compared to the fully automatic one.[1]
 
 ### The features of these machines are as follows
-Robust construction to ensure little vibration.
-It smoothly varies the sizes of the paper bags to be produced.
-They have got correct dimensions.
-Quick and easy operational adjustment since the raw papers is appropriately fit in.
-It’s fitted with one size plate and one size gear for a single size of the paper bag.
-Longer durability
-Semi-automatic machines come in various sizes, ie. The large, medium and small size.
-Require little maintenance and therefore saves you expenses.
-They come with different size plates and gears. The satchel bags are also acquirable.
-It boasts of a high-speed production of paper bags.
-They are made of stainless steel to eliminate rusting and corrosion.
-The machine length and width varies depending on the dimension of the machine whether large, medium or small size.
-It consumes little amount of power.[1]
+* Robust construction to ensure little vibration.
+* It smoothly varies the sizes of the paper bags to be produced.
+* They have got correct dimensions.
+* Quick and easy operational adjustment since the raw papers is appropriately fit in.
+* It’s fitted with one size plate and one size gear for a single size of the paper bag.
+* Longer durability
+* Semi-automatic machines come in various sizes, ie. The large, medium and small size.
+* Require little maintenance and therefore saves you expenses.
+* They come with different size plates and gears. The satchel bags are also acquirable.
+* It boasts of a high-speed production of paper bags.
+* They are made of stainless steel to eliminate rusting and corrosion.
+* The machine length and width varies depending on the dimension of the machine whether large, medium or small size.
+* It consumes little amount of power.[1]
 
 ## c) Manual Paper Bag Making Machine
 Just like the other previous paper bag making machines, manually operated types are also available.
@@ -81,18 +81,18 @@ It costs less compared to the automatic and semi-automatic paper bag making mach
 So it would be suitable for a startup company or business to aid in cutting down costs.[1]
 
  ### The features of the manually operated paper bag making machine include:
-It’s durable.
-It has got a reliable and smooth operation.
-It often requires low maintenance and servicing.
-Most of these machines work with an electric voltage of approximately 240 V.
-An average one has got a capacity of producing 50 – 60 bags per hour.
-The maximum bag width of bags produced is about 100 -200 mm.
-The maximum length of the bags is approximately 100 – 200 mm.
-Its construction design is stiffly carried out.
-### The significant reservations about the manually operated paper bag making machines are:
-The slower the speed of production.
-It requires constant human supervision especially for controlling the input parameters.
-The above shortcomings though shouldn’t prevent you from acquiring such a machine.[1]
+* It’s durable.
+* It has got a reliable and smooth operation.
+* It often requires low maintenance and servicing.
+* Most of these machines work with an electric voltage of approximately 240 V.
+* An average one has got a capacity of producing 50 – 60 bags per hour.
+* The maximum bag width of bags produced is about 100 -200 mm.
+* The maximum length of the bags is approximately 100 – 200 mm.
+* Its construction design is stiffly carried out.
+ ### The significant reservations about the manually operated paper bag making machines are:
+* The slower the speed of production.
+* It requires constant human supervision especially for controlling the input parameters.
+* The above shortcomings though shouldn’t prevent you from acquiring such a machine.[1]
 
 ***
 
@@ -257,3 +257,4 @@ only few machine are mentioned in the profile although many machine manufacturer
 4.fully automatic paper bag making machine,indiamart.com,  [FIG-1](https://www.indiamart.com/proddetail/fully-automatic-paper-bag-making-machine-13195265448.html) 
 5.Paper Bag Making Machine[FIG-2](https://in.all.biz/paper-bag-making-machine-g85392)
 ***
+* 
