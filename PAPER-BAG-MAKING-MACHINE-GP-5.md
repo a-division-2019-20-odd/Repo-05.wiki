@@ -305,6 +305,7 @@ B] Motor used for lead screw.  10RPM 12V DC motors with Gearbox  125gm wei
 
 ## Related images
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th7WVDWN32.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th9J1IE355.jpg)
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
