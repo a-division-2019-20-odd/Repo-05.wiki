@@ -312,7 +312,7 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 passes to the folding mechanism where the paper is fold from one side and further passes to gluing mechanism
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and
 punching on the top side of the bag
-
+![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(3).png)
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
