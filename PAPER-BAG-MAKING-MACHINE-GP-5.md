@@ -326,7 +326,7 @@ components of the machine are as follows:-
 8. Body frame
 9. Conveyor belt
 10. Controller circuit
-FABRICATION
+### FABRICATION
 The following table shows the list of operation performed for the fabrication of each components and its
 material.
 
@@ -334,12 +334,36 @@ material.
 |SR.NO|| COMPONENTS||MATERIALS||OPREATIONS REQUIRED|
 |-----||-----------||---------||-------------------|
 |1.||Shaft||Stainless Steel Feeding, Folding, Gluing,Cutting , Punching|
+|4.| |Fiber Board||Fiber|
+|5.| |Pedestal Bearing| |Cast Steel|
+|6.| |Cylinder| |Stainless Steel|
+### WORKING
+The output of the system is a paper bag when the paper roll is input into the machine .Motor is use in the system
+to transmit the power and operate conveyor speed reduction mechanism, feeding and folding mechanism. The paper
+from paper roll is pulled with the help of pulling mechanism then this paper which will passed to the folding
+mechanism by using roller ,belt and conveyor . Gluing mechanism is used in the system to apply glue on the paper.
+After this operations the cutting operation is carried out and then punching on the top side of the bag. In these way
+final product is taken out that is paper bag
 
+ ### FUTURE SCOPE:
+The system can use for making various adjustable size paper pouch or bag as our requirement. This machine is
+useful for small scale production. By adding flexible folding mechanism to the system, paper bag for variable sizes
+can be obtained. Also we can produce paper bags of large size. Sensing mechanism can be developed to sense glue
+level. Work can be done to fully automate system and increase productivity.
+###  ACKNOWLEDGEMENT
+It has been a great experience of team work of all involved in completion of the design project. We wish
+sincerely thank our project guide Prof. S.N. Gandhare for his suggestion and valuable guidance, inspiration,
+insight and encouragement. It has helped us a long way in taking key decisions and troubleshooting
+problems which occurred in the project. It is because of him that we could synchronies our effort.
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
 
-## Reference
+## ReferenceCONCLUSION :
+ We have been able to design and develop a low cost semi- automatic paper bag making machine. The
+machine converts paper into a paper bag with the help of paper bag making machine. We are able to reduce the
+plastic used.
+
 1.http://ijarece.org/wp-content/uploads/2016/02/IJARECE-VOL-5-ISSUE-1-147-150.pdf
 2.PE0153.pdf
 3.Paper_Bags_and_Pouches.pdf
