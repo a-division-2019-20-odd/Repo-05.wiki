@@ -313,6 +313,30 @@ passes to the folding mechanism where the paper is fold from one side and furthe
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and
 punching on the top side of the bag
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(3).png)
+COMPONENTS
+The project model is designed to low cost semi-automatic paper bag making machine. The major
+components of the machine are as follows:-
+1. AC motor
+2. Pedestal bearing
+3. Pulley
+4. Gear
+5. Folding SS arm’s
+6. Glue solenoidsor roller
+7. Pneumatic cylinder
+8. Body frame
+9. Conveyor belt
+10. Controller circuit
+FABRICATION
+The following table shows the list of operation performed for the fabrication of each components and its
+material.
+
+
+|SR.NO|| COMPONENTS||MATERIALS||OPREATIONS REQUIRED|
+
+|-----||-----------||---------||-------------------|
+|1.|   |Shaft|      |Stainless Steel Feeding, Folding, Gluing,Cutting , Punching|
+|2.|   |Body Frame| |Mild Steel|
+|3.|   |Conveyor Belt| |Rubber|
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
