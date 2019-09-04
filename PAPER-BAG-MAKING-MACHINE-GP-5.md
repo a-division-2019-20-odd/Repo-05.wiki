@@ -332,11 +332,9 @@ material.
 
 
 |SR.NO|| COMPONENTS||MATERIALS||OPREATIONS REQUIRED|
-
 |-----||-----------||---------||-------------------|
-|1.|   |Shaft|      |Stainless Steel Feeding, Folding, Gluing,Cutting , Punching|
-|2.|   |Body Frame| |Mild Steel|
-|3.|   |Conveyor Belt| |Rubber|
+|1.||Shaft||Stainless Steel Feeding, Folding, Gluing,Cutting , Punching|
+
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
