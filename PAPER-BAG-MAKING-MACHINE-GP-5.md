@@ -301,7 +301,10 @@ The output of the system developed is a paper envelope when paper is input into 
 The design of the system was created using Solidworks 
  V. MACHINE COMPONENTS 
       A] Motor: For conveyor and folder motor used is Johnson gear motor. 200RPM   12V DC motors with Metal Gearbox and Metal Gears   18000 RPM base motor  6mm Dia shaft with M3 thread hole  Gearbox diameter 37 mm  Motor Diameter 28.5 mm  Length 63 mm without shaft  Shaft length 30mm  180gm weight  32kgcm torque  No-load current = 800 mA,   Load current = upto 7.5 A(Max) 
-B] Motor used for lead screw.  10RPM 12V DC motors with Gearbox  125gm weight  5kgcm torque  No-load current = 60 mA(Max), 
+B] Motor used for lead screw.  10RPM 12V DC motors with Gearbox  125gm weight  5kgcm torque  No-load current = 6
+
+## Related images
+![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th7WVDWN32.jpg)
 ***
 ## Conclusion
 only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
