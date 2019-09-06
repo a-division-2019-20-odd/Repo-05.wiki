@@ -1,2 +1,0 @@
-|question                                     |Answer                   |type                            |
-|What shoud be the size of machine            |2*2ft                    |Constaint                       |       
