@@ -387,12 +387,12 @@ insight and encouragement. It has helped us a long way in taking key decisions a
 problems which occurred in the project. It is because of him that we could synchronies our effort.
 ***
 ## Conclusion
-only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.[3]
-
-## ReferenceCONCLUSION :
- We have been able to design and develop a low cost semi- automatic paper bag making machine. The
+only few machine are mentioned in the profile although many machine manufacturer are available in the market the address given for machinery manufactures have been taken from reliable sources,to the best of knowledge and contacts however,no responsibilities are admitted inadvertent error or incorrectness is noticed there in.Futher the same have been given by way of information only and do not carry any recommendation.
+We have been able to design and develop a low cost semi- automatic paper bag making machine. The
 machine converts paper into a paper bag with the help of paper bag making machine. We are able to reduce the
-plastic used.
+plastic used.[3]
+
+## Reference
 
 1.http://ijarece.org/wp-content/uploads/2016/02/IJARECE-VOL-5-ISSUE-1-147-150.pdf
 2.PE0153.pdf
