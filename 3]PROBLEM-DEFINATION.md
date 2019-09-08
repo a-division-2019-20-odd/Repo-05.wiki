@@ -80,5 +80,12 @@
 1. The machine should perform  continuously minimum 3 hours.
 1. Ease of operation by common man.
 1. The machine may have self cleaning mechanism or may not be.
-1. Indication of completion of process by any indecation. 
+1. Indication of completion of process by any indication. 
 
+***
+# PROBLEM DEFINATION 1.3:
+
+
+
+***
+### Design a safe,automatic,portable paper bag making machine at a cost of 3000 rupees,which is user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The paper bags should be in the range of 0.2mm-0.5mm and the capacity of the machine is to produce minimum 1 bag per minute,Which is operated  wirelessly and it should have mechanism to perform continuously for 3 hours and machine may have or may not have self cleaning mechanism and it should indicate the process of completion.
