@@ -370,6 +370,5 @@ plastic used.[3]
 1. Paper_Bags_and_Pouches.pdf
 1. fully automatic paper bag making machine,indiamart.com,  [FIG-1](https://www.indiamart.com/proddetail/fully-automatic-paper-bag-making-machine-13195265448.html) 
 1. Paper Bag Making Machine[FIG-2](https://in.all.biz/paper-bag-making-machine-g85392)
-1. ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th7WVDWN32.jpg)
-1. ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th9J1IE355.jpg)
+
 
