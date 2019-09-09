@@ -23,6 +23,15 @@
 |15.  |Should machine be Safe?                              |yes                                   |Objective       |
 |16.  |Should machine have self cleaning system?            |may be or may not be                  |Function        |
 
+|SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
+|------|-------------------------------|------------|
+|1.    | dc motors used                | 4          |
+|2.    | mini board                    | 1          |
+|3.    | arduino                       | 1          |
+|4.    | battery                       | 4          |
+|5.    | bluetooth module              | 1          |
+|6.    | jumper wires                  | as per requirements|
+
 ## THE OBJECTIVES ARE:
 1. Automatic
 1. Portability
