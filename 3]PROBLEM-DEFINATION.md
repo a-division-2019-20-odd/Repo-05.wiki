@@ -83,7 +83,7 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
  # PROBLEM DEFINATION VERSION 1.2:
 
 ***
-###  Design a automatic,portable paper bag making machine at a cost less than 3000 rupees,which is rugged in nature and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft-2ft and a paper bag can hold the weight of 100gm of small gift box and dimension of paper bags will be 15cm-15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and which works continuously 3 hours.
+###  Design a automatic,portable paper bag making machine at a cost less than 3000 rupees,which is rugged in nature and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box and dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and which works continuously 3 hours.
 
 ***
 ## THE FUNCTIONS ARE:
@@ -104,4 +104,4 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 
 ***
 
-### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft-2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm-15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is operated  wirelessly and it should work continuously for 3 hours and it should indicate the process of completion.
+### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is operated  wirelessly and it should work continuously for 3 hours and it should indicate the process of completion.
