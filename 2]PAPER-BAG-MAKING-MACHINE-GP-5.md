@@ -347,7 +347,7 @@ to transmit the power and operate conveyor speed reduction mechanism, feeding an
 from paper roll is pulled with the help of pulling mechanism then this paper which will passed to the folding
 mechanism by using roller ,belt and conveyor . Gluing mechanism is used in the system to apply glue on the paper.
 After this operations the cutting operation is carried out and then punching on the top side of the bag. In these way
-final product is taken out that is paper bag
+final product is taken out that is paper bag.
 
  ### FUTURE SCOPE:
 The system can use for making various adjustable size paper pouch or bag as our requirement. This machine is
