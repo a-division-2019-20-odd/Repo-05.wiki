@@ -9,7 +9,7 @@
 |01.  |What should be the size of machine?                  |It should be 2*2ft                    |Constraint      |
 |02.  |What is your budget?                                 |Less than 3000                        |Constraint      |
 |03.  |Should machine be Automatic or not?                  | Automatic                            |Objective       |    
-|04.  |Should machine makes paper bags with handle or without handle?   |With handle               |Function        |
+|04.  |Should machine make paper bags with handle or without handle?   |With handle               |Function        |
 |05.  |Should paper bag making machine be rugged  or soft?  |Rugged                                |Objective       |  
 |06.  |By what means should machine be controlled?          |Through wireless                      |Function        |
 |07.  |Should machine be portable?                          |yes,it should be portable             |Objective       |
@@ -20,8 +20,7 @@
 |12.  |How many hours should it work continuously?          |It should work 3 hours continuously   |Constraint      |
 |13.  |What is the thickness of paper bag?                  |0.1mm                                 |Constraint      |
 |14.  |What is the indication of process  of complition?    |By any type of indication             |Function        |
-|15.  |Should machine have self cleaning system?            | no                                   |Function        |
-|16.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
+|15.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
 
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
