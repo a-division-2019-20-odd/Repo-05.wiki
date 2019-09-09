@@ -307,13 +307,16 @@ C] Paper bag machines:  Margaret E. Knight (February 14, 1838 – October 12, 19
 ## Related images
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th7WVDWN32.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/th9J1IE355.jpg)
+FIG[4] Automatic paper bag making machine.
 
 ## MECHANISM
 The Paper pulling mechanism is use to pull the paper from the paper roll and by pulling it through the rollers it
 passes to the folding mechanism where the paper is fold from one side and further passes to gluing mechanism
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and
-punching on the top side of the bag
+punching on the top side of the bag.
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(3).png)
+FIG[5]Prototype of machine
+
 ## COMPONENTS
 The project model is designed to low cost semi-automatic paper bag making machine. The major
 components of the machine are as follows:-
