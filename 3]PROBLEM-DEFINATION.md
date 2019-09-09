@@ -21,7 +21,7 @@
 |13.  |What is the thickness of paper bag?                  |0.2-0.5mm                             |Constraint      |
 |14.  |What is the indication of process  of complition?    |By any type of indication             |Function        |
 |15.  |Should machine be Safe?                              |yes                                   |Objective       |
-|16.  |Should machine have self cleaning system?            |may be or may not be                  |Function        |
+|16.  |            |                       |Function        |
 
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
