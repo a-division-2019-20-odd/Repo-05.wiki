@@ -31,6 +31,8 @@
 |4.    | battery                       | 4          |
 |5.    | bluetooth module              | 1          |
 |6.    | jumper wires                  | as per requirements|
+ 
+
 
 ## THE OBJECTIVES ARE:
 1. Automatic
@@ -87,9 +89,12 @@
 ***
 ## THE FUNCTIONS ARE:
 1. The paper bag making machine should be operated by wire less control.
-1. The paper bag making machine should produce paper bags with handle.
-1. Cutting of paper
+1. Cutting of paper.
+1. Stereo pressing with the help of glue.
+1. Patching of bottom.
+1. Punching of handles to the bag
 1. Indication of completion of process by any indication.
+
  
 
 ***
@@ -98,4 +103,4 @@
 
 
 ***
-### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute,Which is operated  wirelessly and it should work continuously for 3 hours and machine has not self cleaning mechanism and it should indicate the process of completion.
+### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is operated  wirelessly and it should work continuously for 3 hours and it should indicate the process of completion.
