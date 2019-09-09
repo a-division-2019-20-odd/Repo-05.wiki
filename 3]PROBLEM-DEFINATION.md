@@ -52,7 +52,7 @@
 |AUTOMATIC |****     | 1         |   1         | 1    | 3   |
 |PORTABILITY| 0      |****       |  1          | 1    |  2  | 
 |USER-FRIENDLY| 0    |  0        |  ****       |  0   |   0 | 
-|RUGGEDNESS    |  0     |    0      |    1        | **** |  3  |
+|RUGGEDNESS    |  0     |    0      |    1        | **** |  1 |
 
 ## OBJECTIVES IN ORDER OF DECREASING VALUE:
 1. Automatic
