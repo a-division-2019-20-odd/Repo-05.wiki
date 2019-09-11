@@ -89,8 +89,8 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 ## THE FUNCTIONS ARE:
 1. The paper bag making machine should be operated by wire less control.
 1. Cutting of paper.
-1. Stereo pressing with the help of glue.
-1. Patching of bottom.
+1. Stereo pressing of paper with the help of glue.
+1. Patching of bottom of paper bags.
 1. Punching of handles to the bag
 1. Indication of completion of process by any indication.
 
