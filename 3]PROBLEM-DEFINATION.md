@@ -20,8 +20,10 @@
 |12.  |How many hours should it work continuously?          |It should work 3 hours continuously   |Constraint      |
 |13.  |What is the thickness of paper bag?                  |0.1mm                                 |Constraint      |
 |14.  |What is the indication of process  of complition?    |Sound indication                      |Function        |
-|15.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
-|18.  |what should be the shape of the bag?                 |square                                |objective       |
+|15.  |what is the dimension of the gift box?               |10cm*10cm                             |objective       |
+|16.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
+|17.  |what should be the shape of the bag?                 |square                                |objective       |
+
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
 |1.    | dc motors used                | 4          |
