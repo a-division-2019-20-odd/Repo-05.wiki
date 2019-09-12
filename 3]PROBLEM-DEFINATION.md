@@ -21,7 +21,6 @@
 |13.  |What is the indication of process  of complition?    |Sound indication                      |Function        |
 |14.  |what is the dimension of the gift box?               |10cm*10cm                             |objective       |
 |15.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
-|16.  |what should be the shape of the bag?                 |square                                |objective       |
 
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
@@ -40,7 +39,6 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 1. User-friendly
 1. Ruggedness
 1. Water resistant
-1. square bag
 
 ***
 
@@ -48,13 +46,14 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 # PAIR-WISE COMPARISON CHART (PCC)
 
 ***
-|OBJECTIVES|AUTOMATIC|PORTABILITY|USER-FRIENDLY|RUGGEDNESS|SCORE|
-|----------|---------|-----------|-------------|------|-----|
-|AUTOMATIC |****     | 1         |   1         | 1    | 3   |
-|PORTABILITY| 0      |****       |  1          | 1    |  2  | 
-|USER-FRIENDLY| 0    |  0        |  ****       |  0   |   0 | 
-|RUGGEDNESS    |  0     |    0      |    1        | **** |  1 |
-
+|OBJECTIVES|AUTOMATIC|PORTABILITY|USER-FRIENDLY|RUGGEDNESS |Water Resistant|SCORE|
+|----------|---------|-----------|-------------|------|--------|-----|
+|AUTOMATIC |****     | 1         |   1         | 1    |1| 3   |
+|PORTABILITY| 0      |****       |  1          | 1    | 1| 2  | 
+|USER-FRIENDLY| 0    |  0        |  ****       |  0   |  1| 0 | 
+|RUGGEDNESS    |  0     |    0      |    1        | **** |1|  1 |
+| Water Resistant | 0  |  0  |    0      |  0   |  0  |  0  |
+   
 ## OBJECTIVES IN ORDER OF DECREASING VALUE:
 1. Automatic
 1. Portability
