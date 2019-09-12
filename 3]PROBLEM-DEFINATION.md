@@ -11,17 +11,17 @@
 |03.  |Should machine be Automatic or not?                  | Automatic                            |Objective       |    
 |04.  |Should machine make paper bags with handle or without handle?   |With handle               |Function        |
 |05.  |Should paper bag making machine be rugged  or soft?  |Rugged                                |Objective       |  
-|06.  |By what means should machine be controlled?          |Through wireless                      |Function        |
+|06.  |By what means should machine be controlled?          |app operated                          |Function        |
 |07.  |Should machine be portable?                          |yes,it should be portable             |Objective       |
 |08.  |How many bags it should prepare in 1 minute?         |Minimum 1 bag per min                 |Constraint      |
 |09.  |Should the paper bag be water resistance?            |Yes                                   |Objective       |
-|10.  |Should the machine be easily operated by common man? |It should be user friendly            |Objective       |
+|10.  |Should the machine be easily operated?               |It should be user friendly            |Objective       |
 |11.  |What is the capacity of paper bags have to be produced?|It should carry small gift box of 100gm |Constraint  |
 |12.  |How many hours should it work continuously?          |It should work 3 hours continuously   |Constraint      |
 |13.  |What is the thickness of paper bag?                  |0.1mm                                 |Constraint      |
-|14.  |What is the indication of process  of complition?    |By any type of indication             |Function        |
+|14.  |What is the indication of process  of complition?    |Sound indication                      |Function        |
 |15.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
-
+|18.  |what should be the shape of the bag?                 |square                                |objective       |
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
 |1.    | dc motors used                | 4          |
@@ -38,7 +38,8 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 1. Portability
 1. User-friendly
 1. Ruggedness
-1. Resistivity of water 
+1. Water resistant
+1. square bag
 
 ***
 
@@ -87,12 +88,11 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 
 ***
 ## THE FUNCTIONS ARE:
-1. The paper bag making machine should be operated by wire less control.
-1. Cutting of paper.
+1. The paper bag making machine should be operated by app operated control.
 1. Stereo pressing of paper with the help of glue.
 1. Patching of bottom of paper bags.
 1. Punching of handles to the bag
-1. Indication of completion of process by any indication.
+1. Indication of completion of process by a light indication.
 
  
 
@@ -104,4 +104,4 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 
 ***
 
-### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is operated  wirelessly and it should work continuously for 3 hours and it should indicate the process of completion.
+### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is app operated and it should work continuously for 3 hours and it should indicate the process of completion.
