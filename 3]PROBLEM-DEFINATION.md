@@ -94,7 +94,7 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 1. Punching of handles to the bag
 1. Indication of completion of process by any type of indication.
 
- 
+
 
 ***
 
