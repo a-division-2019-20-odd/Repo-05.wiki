@@ -8,4 +8,15 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 ***
 
+### LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
+|INPUTS|OUTPUTS|
+|------|-------|
 
+
+
+
+
+
+
+
+### BLACK BOX MODEL.
