@@ -19,8 +19,7 @@
 |11.  |How many hours should it work continuously?          |It should work 3 hours continuously   |Constraint      |
 |12.  |What is the thickness of paper bag?                  |0.1mm                                 |Constraint      |
 |13.  |What is the indication of process  of complition?    |Sound indication                      |Function        |
-|14.  |what is the dimension of the gift box?               |10cm*10cm                             |objective       |
-|15.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
+|14.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
 
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
 |------|-------------------------------|------------|
@@ -48,10 +47,10 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 ***
 |OBJECTIVES|AUTOMATIC|PORTABILITY|USER-FRIENDLY|RUGGEDNESS |Water Resistant|SCORE|
 |----------|---------|-----------|-------------|------|--------|-----|
-|AUTOMATIC |****     | 1         |   1         | 1    |1| 3   |
-|PORTABILITY| 0      |****       |  1          | 1    | 1| 2  | 
-|USER-FRIENDLY| 0    |  0        |  ****       |  0   |  1| 0 | 
-|RUGGEDNESS    |  0     |    0      |    1        | **** |1|  1 |
+|AUTOMATIC |****     | 1         |   1         | 1    |1| 4   |
+|PORTABILITY| 0      |****       |  1          | 1    | 1| 3  | 
+|USER-FRIENDLY| 0    |  0        |  ****       |  0   |  1| 1 | 
+|RUGGEDNESS    |  0     |    0      |    1        | **** |1|  2 |
 | Water Resistant | 0  |  0  |    0      |  0   |  0  |  0  |
    
 ## OBJECTIVES IN ORDER OF DECREASING VALUE:
@@ -59,15 +58,16 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 1. Portability
 1. Ruggedness
 1. User friendly
+1. Water resistance
 
 
 
 ***
 
-# PROBLEM DEFINATION VERSION 1.1:
+##  PROBLEM DEFINATION VERSION 1.1:
 
 ***
-###  Design a paper bag making machine which is automatic, portable, which is rugged in nature,which produces water resistant paper bags,which is user friendly in terms of ease of operation of machine by any common man.
+ Design a paper bag making machine which is automatic, portable, which is rugged in nature,which produces water resistant paper bags,which is user friendly in terms of ease of operation of machine by any common man.
 
 ***
 ## THE CONSTRAINTS ARE:
@@ -81,14 +81,14 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 ***
   
  
- # PROBLEM DEFINATION VERSION 1.2:
+  ## PROBLEM DEFINATION VERSION 1.2:
 
 ***
-###  Design a automatic,portable paper bag making machine at a cost less than 3000 rupees,which is rugged in nature and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box and dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and which works continuously 3 hours.
+  Design a automatic,portable paper bag making machine at a cost less than 3000 rupees,which is rugged in nature and produces water resistance paper bags and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box and dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and which works continuously 3 hours.
 
 ***
 ## THE FUNCTIONS ARE:
-1. The paper bag making machine should be operated by app operated control.
+1. The paper bag making machine should be operated by wireless control.
 1. Stereo pressing of paper with the help of glue.
 1. Patching of bottom of paper bags.
 1. Punching of handles to the bag
@@ -98,10 +98,10 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 
 ***
 
-# PROBLEM DEFINATION 1.3:
+##  PROBLEM DEFINATION 1.3:
 
 
 
 ***
 
-### Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man.The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is app operated and it should work continuously for 3 hours and it should indicate the process of completion.
+Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion.
