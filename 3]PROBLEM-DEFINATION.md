@@ -11,14 +11,14 @@
 |03.  |Should machine be Automatic or not?                  | Automatic                            |Objective       |    
 |04.  |Should machine make paper bags with handle or without handle?   |With handle               |Function        |
 |05.  |Should paper bag making machine be rugged  or soft?  |Rugged                                |Objective       |  
-|06.  |By what means should machine be controlled?          |app operated                          |Function        |
+|06.  |By what means should machine be controlled?          |wireless control                          |Function        |
 |07.  |Should machine be portable?                          |yes,it should be portable             |Objective       |
 |08.  |How many bags it should prepare in 1 minute?         |Minimum 1 bag per min                 |Constraint      |
 |09.  |Should the paper bag be water resistance?            |Yes                                   |Objective       |
 |10.  |What is the capacity of paper bags have to be produced?|It should carry small gift box of 100gm |Constraint  |
 |11.  |How many hours should it work continuously?          |It should work 3 hours continuously   |Constraint      |
 |12.  |What is the thickness of paper bag?                  |0.1mm                                 |Constraint      |
-|13.  |What is the indication of process  of complition?    |Sound indication                      |Function        |
+|13.  |What is the indication of process  of complition?    |any type of indication                     |Function        |
 |14.  |What should be the dimension of paper bag?           |15cm*15cm                             |Constraint      |
 
 |SL NO.|OBSERVATION AND FROM LIT.SURVEY|REQUIREMENTS|
@@ -92,7 +92,7 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 1. Stereo pressing of paper with the help of glue.
 1. Patching of bottom of paper bags.
 1. Punching of handles to the bag
-1. Indication of completion of process by a light indication.
+1. Indication of completion of process by any type of indication.
 
  
 
@@ -104,4 +104,4 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 
 ***
 
-Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion.
+Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ft*2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm*15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute and it should cut the paper,stereo pressing of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion by any type of indication.
