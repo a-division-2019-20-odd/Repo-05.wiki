@@ -6,7 +6,7 @@
 
 |Sr.no|Question of designer                                 |Answer of client                      |Type of Answer  |
 |-----|-----------------------------------------------------|--------------------------------------|----------------|
-|01.  |What should be the size of machine?                  |It should be 2ft*2ft                    |Constraint      |
+|01.  |What should be the size of machine?                  |It should be 2ft*2ft                  |Constraint      |
 |02.  |What is your budget?                                 |Less than 3000                        |Constraint      |
 |03.  |Should machine be Automatic or not?                  | Automatic                            |Objective       |    
 |04.  |Should machine make paper bags with handle or without handle?   |With handle               |Function        |
