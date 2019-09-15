@@ -1,6 +1,6 @@
 
 ***
-### PROBLEM DEFINATION VERSION 1.3:
+### 2.1: PROBLEM DEFINATION:
 
 ***
 
@@ -8,7 +8,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 ***
 
-### LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
+### 2.2: LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
 |INPUTS|OUTPUTS|
 |------|-------|
 
@@ -31,7 +31,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
  
 ***
 
-### FUNCTIONS OF PAPER BAG MAKING MACHINE:
+### 2.3: FUNCTIONS OF PAPER BAG MAKING MACHINE:
 1. The paper bag making machine should be operated by wireless control.
 1. Stereo pressing of paper with the help of glue.
 1. Patching of bottom of paper bags.
