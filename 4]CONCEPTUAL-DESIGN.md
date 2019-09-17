@@ -38,7 +38,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 1. Stereo pressing of paper with the help of glue.
 1. Patching of bottom of paper bags.
 1. Punching of handles to the bag.
-1. Indication of completion of process by any type of indication.
+1. Indication of completion of process by a light.
 
 ***
 ### 2.3.1:FUNCTION TREE
