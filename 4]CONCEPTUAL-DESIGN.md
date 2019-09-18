@@ -8,7 +8,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 ***
 
-### 2.2: LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
+## 2.2: LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|light  energy|
@@ -22,14 +22,11 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 
 
+##  BLACK BOX MODEL.
 
-### BLACK BOX MODEL.
+
 
 ![BLACK BOX](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/124.jpg)
-
-
-
-
 
 
  
