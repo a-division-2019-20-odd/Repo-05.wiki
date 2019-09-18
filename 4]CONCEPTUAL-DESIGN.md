@@ -43,6 +43,23 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 1. Indication of completion of process by a light.
 
 ***
+|User action| System behaviour|
+|----------------|-----------------|
+|                |indicate the paper is empty|
+|load the paper |accept the paper|
+|              | storing the paper|
+| wireless command to start the machine|accept the command|
+|                              |  take the paper|
+|                  | paper is passed through conveyor belt|
+|                  | take the glue|
+|    | stereo pressing of the paper with the help  of glue|
+|  |patching of the bottom of the bags |
+|  |punching the handles to the bag|
+|  |indication of light after the process is completed|
+|  |dispensing the paper bag  |
+|receiving the paper bag  | |
+
+
 ### 2.3.1:FUNCTION TREE
 
 ![FUNCTION TREE](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.docx.jpg)
@@ -52,3 +69,5 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ### 2.3.2:GLASS BOX
 
 ![glass box](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/glass%20box.jpg)
+  
+ 
