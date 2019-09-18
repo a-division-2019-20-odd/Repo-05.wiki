@@ -12,7 +12,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|light  energy|
-|Paper piece|Paper bags|
+|Peices of papers|Paper bags|
 |data|   |
 
 ***
