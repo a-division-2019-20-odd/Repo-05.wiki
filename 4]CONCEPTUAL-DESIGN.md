@@ -62,7 +62,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 ![FUNCTION TREE](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.docx.jpg)
 
-
+![FUNCTION TREE](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.docx.jpg)
 
 ### 2.3.2:GLASS BOX
 
