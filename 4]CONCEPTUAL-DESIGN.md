@@ -11,9 +11,9 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ### 2.2: LIST OF INPUTS,OUTPUTS OF THE SYSTEM:
 |INPUTS|OUTPUTS|
 |------|-------|
-|power supply|mechanical energy|
-|charged battery|discharged battery|
-|switch ON|work accordingly|
+|Electrical energy|Mechanical energy|
+|Paper|Paper bags|
+|Switching|work accordingly|
 
 ***
 
