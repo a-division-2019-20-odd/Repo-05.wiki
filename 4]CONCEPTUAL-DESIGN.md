@@ -1,10 +1,10 @@
 
 ***
-### 2.1: PROBLEM DEFINATION:
+### 2.1: PROBLEM DEFINITION:
 
 ***
 
-Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ftX2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cmX15cm.The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute ,stereo pressing of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion by any type of indication.
+Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ftX2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cmX15cm. The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute ,stereo pressing of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion by any type of indication.
 
 ***
 
@@ -12,8 +12,8 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|light  energy|
-|Peices of papers|Paper bags|
-|data|   |
+|Pieces of papers|Paper bags|
+|input command|   |
 
 ***
 
@@ -41,7 +41,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 1. Indication of completion of process by a light.
 
 ***
-|User action| System behaviour|
+|User action| System behavior|
 |----------------|-----------------|
 |                |indicate the paper is empty|
 |load the paper |accept the paper|
