@@ -68,6 +68,8 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
   
  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/glass%20box.jpg)
 
+![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/HHH.jpg)
+
 
 MORPHOLOGICAL CHART
 
