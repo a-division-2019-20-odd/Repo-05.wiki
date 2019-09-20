@@ -72,7 +72,7 @@ MORPHOLOGICAL CHART
 
 |Function | Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|-----|------|-----|
-|gluing | fevicol 
+|gluing | fevicol ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/fevicol-adhesive-gum-500x500.jpg)|fevi stick 
 |paper input|Paper pieces ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/paper%20piece.jfif)| paper roll ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/paper%20roll.jfif)|***|***|
 |motor |
 |Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)| speakers ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/speaker.webp) | led light  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/led%20light.webp)| no indication|
