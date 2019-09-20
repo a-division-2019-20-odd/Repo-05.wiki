@@ -70,8 +70,9 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 
 MORPHOLOGICAL CHART
 
-|Function | Mean 1|Mean 2|Mean 3|Mean 4
+|Function | Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|-----|------|-----|
 |gluing |
 |paper input|
 |motor |
-|Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)| speakers ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/speaker.webp) |
+|Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)| speakers ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/speaker.webp) | led light  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/led%20light.webp)| no indication|
