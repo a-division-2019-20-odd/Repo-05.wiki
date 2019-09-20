@@ -76,3 +76,4 @@ MORPHOLOGICAL CHART
 |paper input|
 |motor |
 |Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)| speakers ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/speaker.webp) | led light  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/led%20light.webp)| no indication|
+|Material transportion | conveyor belt ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/conveyor%20belt.jfif)| conveyor rollers  
