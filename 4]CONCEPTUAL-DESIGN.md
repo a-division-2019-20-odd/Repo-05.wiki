@@ -74,4 +74,4 @@ MORPHOLOGICAL CHART
 |gluing |
 |paper input|
 |motor |
-|Indication|  
+|Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)|  
