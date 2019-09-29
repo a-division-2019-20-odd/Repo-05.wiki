@@ -33,4 +33,7 @@
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1              |Automatic|           |             |
-                 |          |          |             |
+|               |Portability|         |             |
+|               |Ruggedness|          |             |
+|               |Userfriendly|        |             |
+|               |Water resistance|     |            |
