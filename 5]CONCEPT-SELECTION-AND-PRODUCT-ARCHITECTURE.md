@@ -19,7 +19,7 @@
 |OBJECTIVES|DESIGN NO.1|DESIGN NO.2|DESIGN NO.3|DESIGN NO.4|
 |----------|-----------|-----------|-----------|-----------|
 |Automatic |           |           |           |           |
-|Portability|          |           |           |           |
+|Portability|          |           |           |           ||
 |Ruggedness|           |           |           |           |
 |User friendly|        |           |           |           |
 |Water resistance|     |           |           |           |    
@@ -29,3 +29,6 @@
 ### The best concept selected is 
 
 ***
+## JUSTIFICATIONS
+|Design Idea no.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
