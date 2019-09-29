@@ -37,3 +37,18 @@
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
 |               |Water resistance|     |            |
+|2              |Automatic|           |             |
+|               |Portability|         |             |
+|               |Ruggedness|          |             |
+|               |Userfriendly|        |             |
+|               |Water resistance|     |            |
+|3              |Automatic|           |             |
+|               |Portability|         |             |
+|               |Ruggedness|          |             |
+|               |Userfriendly|        |             |
+|               |Water resistance|     |            |
+|4              |Automatic|           |             |
+|               |Portability|         |             |
+|               |Ruggedness|          |             |
+|               |Userfriendly|        |             |
+|               |Water resistance|     |            |
