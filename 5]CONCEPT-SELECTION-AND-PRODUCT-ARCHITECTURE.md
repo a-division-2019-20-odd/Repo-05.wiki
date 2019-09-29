@@ -12,4 +12,7 @@
 |Ruggedness |     |
 |User friendly|   |
 |Water resistance|  |
- 
+## PUGH CHART
+|OBJECTIVES|DESIGN NO.1|DESIGN NO.2|DESIGN NO.3|DESIGN NO.4|
+|----------|-----------|-----------|-----------|-----------|
+|Automatic | 
