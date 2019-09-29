@@ -32,3 +32,5 @@
 ## JUSTIFICATIONS
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
+|1              |Automatic|           |             |
+                 |          |          |             |
