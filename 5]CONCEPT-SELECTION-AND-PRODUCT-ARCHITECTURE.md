@@ -20,3 +20,6 @@
 |Ruggedness|           |           |           |           |
 |User friendly|        |           |           |           |
 |Water resistance|     |           |           |           |    
+|+ Score|              |           |           |           |
+|- Score|              |           |           |           |
+|Total  |              |           |           |           |
