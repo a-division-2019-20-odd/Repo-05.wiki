@@ -4,7 +4,7 @@
 
 ***
 
-Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ftX2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cmX15cm. The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute,applying the of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion by any type of indication.
+Design an automatic,portable paper bag making machine at a cost less than of 3000 rupees,which is rugged and user friendly in terms of ease of operation of machine by any common man and produces water resistant paper bags .The size of the machine is 2ft X 2ft and a paper bag can hold the weight of 100gm of small gift box.The dimension of paper bags will be 15cm X 15cm. The thickness of paper bags will be 0.1mm and the capacity of the machine is to produce minimum 1 bag per minute,applying the of glue, punch the handles,patch the bottom,Which is controlled by wireless control system and it should work continuously for 3 hours and it should indicate the process of completion by any type of indication.
 
 ***
 
@@ -13,7 +13,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |------|-------|
 |Electrical energy|light  energy|
 |Pieces of papers|Paper bags|
-|input command|   |
+|Input command|   |
 
 ***
 
@@ -35,7 +35,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ### 2.3: FUNCTIONS OF PAPER BAG MAKING MACHINE:
 1. The paper bag making machine should be operated by wireless control.
 1. Gluing of the paper.
-1. Formation of sides of paper bag
+1. Formation of sides of paper bag.
 1. Pressing of the paper.
 1. Punching of handles to the bag.
 1. Indication of completion of process by a light.
