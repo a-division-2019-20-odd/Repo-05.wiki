@@ -35,8 +35,8 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ### 2.3: FUNCTIONS OF PAPER BAG MAKING MACHINE:
 1. The paper bag making machine should be operated by wireless control.
 1. Gluing of the paper.
-1. Pressing of the paper. 
-1. Patching of bottom of paper bags.
+1. Formation of sides of paper bag
+1. Pressing of the paper.
 1. Punching of handles to the bag.
 1. Indication of completion of process by a light.
 
@@ -48,8 +48,7 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |              | storing the paper|
 | wireless command to start the machine|accept the command|
 |command to accept  the paper                |  take a single paper piece|
-|    | take the glue|
-|      |take another paper piece|
+|    | sence  the glue|
 |    | pressing of the papers|
 |  |patching of the bottom of the bags |
 |  |punching the handles to the bag|
