@@ -48,10 +48,10 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |              | storing the paper|
 | wireless command to start the machine|accept the command|
 |command to accept  the paper                |  take a single paper piece|
-|    | sence  the glue|
-|    | pressing of the papers|
-|  |patching of the bottom of the bags |
-|  |punching the handles to the bag|
+|    | sence  the the paper|
+|    |apply glue to paper
+|    | pressing the glued paper |
+|  |punching handles|
 |  |indication of light after the process is completed|
 |  |dispensing the paper bag  |
 |receiving the paper bag  | |
