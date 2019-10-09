@@ -18,9 +18,9 @@
 ## PUGH CHART
 |OBJECTIVES|DESIGN NO.1|DESIGN NO.2|DESIGN NO.3|DESIGN NO.4|
 |----------|-----------|-----------|-----------|-----------|
-|Automatic |    0      |  DATUM    |           |           |
-|Portability|          |  DATUM    |           |           |
-|Ruggedness|           |  DATUM    |           |           |
+|Automatic |     0     |  DATUM    |    -      |           |
+|Portability|    -     |  DATUM    |    --     |           |
+|Ruggedness|     --    |  DATUM    |     +     |           |
 |User friendly|        |  DATUM    |           |           |
 |Water resistance|     |  DATUM    |           |           |    
 |+ Score|              |    ---    |           |           |
