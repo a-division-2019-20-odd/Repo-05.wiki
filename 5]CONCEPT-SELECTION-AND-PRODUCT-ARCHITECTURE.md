@@ -54,5 +54,8 @@
 |               |Userfriendly|        |             |
 |               |Water resistance|    |             |
 
+***
 
-## SUBSYSTEMS
+
+
+## CLUSTERING OF SUB FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX OR FUNCTION TREE
