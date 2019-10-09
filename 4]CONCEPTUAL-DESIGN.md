@@ -81,3 +81,5 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ## DESIGNS
 ### Design 1:
 ![design 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/anand_design%5B1%5D.jpg)
+### Design 2:
+![design 2](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh_design%5B1%5D.jpg)
