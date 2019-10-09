@@ -7,25 +7,25 @@
 ## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES
 |OBJECTIVES |WIEGHTAGE|
 |-----------|---------|
-|Automatic  |     |
-|Portability|     |
-|Ruggedness |     |
-|User friendly|   |
-|Water resistance|  |
+|Automatic  |  8   |
+|Portability|  7   |
+|Ruggedness |  6   |
+|User friendly| 5  |
+|Water resistance| 3 |
 
 ***
 
 ## PUGH CHART
 |OBJECTIVES|DESIGN NO.1|DESIGN NO.2|DESIGN NO.3|DESIGN NO.4|
 |----------|-----------|-----------|-----------|-----------|
-|Automatic |           |           |           |           |
-|Portability|          |           |           |           ||
-|Ruggedness|           |           |           |           |
-|User friendly|        |           |           |           |
-|Water resistance|     |           |           |           |    
-|+ Score|              |           |           |           |
-|- Score|              |           |           |           |
-|Total  |              |           |           |           |
+|Automatic |    0      |  DATUM    |           |           |
+|Portability|          |  DATUM    |           |           |
+|Ruggedness|           |  DATUM    |           |           |
+|User friendly|        |  DATUM    |           |           |
+|Water resistance|     |  DATUM    |           |           |    
+|+ Score|              |    ---    |           |           |
+|- Score|              |     ---   |           |           |
+|Total  |              |     0     |           |           |
 ### The best concept selected is Design 2
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20design.jpg)
 
