@@ -21,11 +21,11 @@
 |Automatic |     0     |  DATUM    |    -      |           |
 |Portability|    -     |  DATUM    |    --     |           |
 |Ruggedness|     --    |  DATUM    |     +     |           |
-|User friendly|        |  DATUM    |           |           |
+|User friendly|   0    |  DATUM    |     -     |           |
 |Water resistance|     |  DATUM    |           |           |    
-|+ Score|              |    ---    |           |           |
-|- Score|              |     ---   |           |           |
-|Total  |              |     0     |           |           |
+|+ Score|        0     |    ---    |     6     |           |
+|- Score|      -19     |     ---   |     -27   |           |
+|Total  |       -19    |     0     |     -21   |           |
 ### The best concept selected is Design 2
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20design.jpg)
 
@@ -33,11 +33,11 @@
 ## JUSTIFICATIONS
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1              |Automatic|           |             |
-|               |Portability|         |             |
-|               |Ruggedness|          |             |
-|               |Userfriendly|        |             |
-|               |Water resistance|     |            |
+|1              |Automatic|    0      |      |
+|               |Portability|     -7  |             |
+|               |Ruggedness|   -12    |             |
+|               |Userfriendly|    0   |             |
+|               |Water resistance|    |             |
 |2              |Automatic|           |             |
 |               |Portability|         |             |
 |               |Ruggedness|          |             |
