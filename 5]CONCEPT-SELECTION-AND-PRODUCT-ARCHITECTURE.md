@@ -33,7 +33,7 @@
 ## JUSTIFICATIONS
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1              |Automatic|    0      |      |
+|1              |Automatic|    0      |             |
 |               |Portability|     -7  |             |
 |               |Ruggedness|   -12    |             |
 |               |Userfriendly|    0   |             |
@@ -42,17 +42,17 @@
 |               |Portability|         |             |
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
-|               |Water resistance|     |            |
+|               |Water resistance|    |             |
 |3              |Automatic|           |             |
 |               |Portability|         |             |
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
-|               |Water resistance|     |            |
+|               |Water resistance|    |             |
 |4              |Automatic|           |             |
 |               |Portability|         |             |
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
-|               |Water resistance|     |            |
+|               |Water resistance|    |             |
 
 
 ## SUBSYSTEMS
