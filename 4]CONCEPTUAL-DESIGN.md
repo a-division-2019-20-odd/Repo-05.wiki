@@ -75,3 +75,9 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 |load the paper |Paper pieces ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/paper%20piece.jfif)| paper roll ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/paper%20roll.jfif)|***|***|
 |Indication|display indication ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/display%20indicaton.webp)| speakers ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/speaker.webp) | led light  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/led%20light.webp)| no indication |
 |Material transportion | conveyor belt ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/conveyor%20belt.jfif)| conveyor rollers  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/conveyor%20roller.jfif) | By hands ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/hands.jfif) | Hand operated rollers  ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/hand%20operated%20roller.jfif) |
+
+***
+
+## DESIGNS
+### Design 1:
+![design 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/anand_design%5B1%5D.jpg)
