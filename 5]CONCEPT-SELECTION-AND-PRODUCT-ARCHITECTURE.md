@@ -84,6 +84,15 @@
 | DESPENSING|||
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
+|FUNCTION|COMPONENTS|
+|--------|----------|
+|Gluing |Glue,Servo motor|
+|moving|rollers|
+|folding|wooden clamps|
+|pressing|wooden clamp|
+|punching|punching device|
+|indication|IR sensors|
+|despence|rollers|
 
 ***
 ## SYSTEM INTERACTION TABLE
