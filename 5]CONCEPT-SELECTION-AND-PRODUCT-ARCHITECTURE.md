@@ -73,6 +73,15 @@
 1. INDICATION
 1. DESPENSING
 
+|Subsystem|Energy interaction|Material Interaction|Data Interaction|
+|---------|------------------|--------------------|----------------|
+| GLUING |                   |gluing at the edges of the paper|
+| MOVING |                   | movement of the paper using rollers|
+| FOLDING |                  |folding of the paper by acrylic sheet and motor| 
+| PRESSING | |pressing with the help of rollers|
+| PUNCHING ||punching with the help of semiautomatic device|
+| INDICATION|                |led light indication|
+| DESPENSING|||
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
 
