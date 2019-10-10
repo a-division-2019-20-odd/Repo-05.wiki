@@ -27,7 +27,7 @@
 |- Score|      -19     |     ---   |     -27   |           |
 |Total  |       -19    |     0     |     -21   |           |
 ### The best concept selected is Design 2
-![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20design.jpg)
+
 
 ***
 ## JUSTIFICATIONS
