@@ -45,10 +45,10 @@
 |               |Ruggedness|     0     |    Datum         |
 |               |Userfriendly|    0    |    Datum         |
 |               |Water resistance|    |             |
-|3              |Automatic|           |             |
-|               |Portability|         |             |
-|               |Ruggedness|          |             |
-|               |Userfriendly|        |             |
+|3              |Automatic|       -8    |  some part of the machine is not automatic  |
+|               |Portability|   -14      |  Machine is not easy to carry   |
+|               |Ruggedness|   6       | soft materials are not much used  |
+|               |Userfriendly|    -5    |As the machine is large it is not easy to use  |
 |               |Water resistance|    |             |
 |4              |Automatic|           |             |
 |               |Portability|         |             |
