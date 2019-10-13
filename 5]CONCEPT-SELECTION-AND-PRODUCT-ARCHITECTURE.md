@@ -53,37 +53,17 @@
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
 |               |Water resistance|    |             |
-
-***
-
-
-
-## CLUSTERING OF SUB FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX OR FUNCTION TREE
-![subsystem](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/SUBSYSTEM.jpg)
-
 ***
 
 ## IDENTIFIED LIST OF SUBSYSTEM
-1. INPUT OR LOADING PAPERS AND GLUE
-1. GLUING 
-1. MOVING 
-1. FOLDING 
-1. PRESSING 
-1. PUNCHING 
-1. INDICATION
-1. DESPENSING
+1. INSERTION
+1. SIDES FORMATION
+1. PUNCHING
+1. DESPENCING
 
-|Subsystem|Energy interaction|Material Interaction|Data Interaction|
-|---------|------------------|--------------------|----------------|
-| GLUING |                   |gluing at the edges of the paper|
-| MOVING |                   | movement of the paper using rollers|
-| FOLDING |                  |folding of the paper by acrylic sheet and motor| 
-| PRESSING | |pressing with the help of rollers|
-| PUNCHING ||punching with the help of semiautomatic device|
-| INDICATION|                |led light indication|
-| DESPENSING|||
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
+
 |FUNCTION|COMPONENTS|
 |--------|----------|
 |Gluing |Glue,Servo motor|
