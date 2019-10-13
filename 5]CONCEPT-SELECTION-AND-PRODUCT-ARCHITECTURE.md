@@ -38,10 +38,10 @@
 |               |Ruggedness|   -12    | there are some soft material used like fevistick       |
 |               |Userfriendly|    0   | less interaction of human required            |
 |               |Water resistance|    |             |
-|2              |Automatic|      0     |     datum        |
-|               |Portability|  0       |    datum         |
-|               |Ruggedness|   0       |    datum         |
-|               |Userfriendly|    0    |   datum          |
+|2              |Automatic|           |             |
+|               |Portability|         |             |
+|               |Ruggedness|          |             |
+|               |Userfriendly|        |             |
 |               |Water resistance|    |             |
 |3              |Automatic|           |             |
 |               |Portability|         |             |
