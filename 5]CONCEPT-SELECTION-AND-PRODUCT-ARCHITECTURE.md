@@ -77,4 +77,48 @@
 
 ***
 ## SYSTEM INTERACTION TABLE
-INSERSION v/s SIDES FORMATION
+### INSERSION v/s SIDES FORMATION
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
+  
+
+### INSERTION v/s PUNCHING
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
+   
+
+### INSERTION v/s DESPENCING 
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
+ 
+
+### SIDES FORMATION v/s PUNCHING
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
+
+### SIDES FORMATION v/s DESPENCING
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
+
+
+### PUNCHING v/s DESPENCING
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |                           |
+|Material    |                           |
+|Data        |                           |
