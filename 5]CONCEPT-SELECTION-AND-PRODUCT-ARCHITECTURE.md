@@ -33,15 +33,15 @@
 ## JUSTIFICATIONS
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1              |Automatic|    0      |    machine is fully automatic         |
-|               |Portability| -7      | machine is bit broad |
-|               |Ruggedness|   -12    | there are some soft material used like fevistick       |
-|               |Userfriendly|    0   | less interaction of human required            |
+|1              |Automatic|    0      |    Machine is fully automatic         |
+|               |Portability| -7      | Dimensions of machine are bit large |
+|               |Ruggedness|   -12    | There are some soft material used like fevistick       |
+|               |Userfriendly|    0   | Less interaction of human required            |
 |               |Water resistance|    |             |
-|2              |Automatic|      0     |   datum          |
-|               |Portability|   0      |  datum           |
-|               |Ruggedness|     0     |    datum         |
-|               |Userfriendly|    0    |    datum         |
+|2              |Automatic|      0     |   Datum          |
+|               |Portability|   0      |  Datum           |
+|               |Ruggedness|     0     |    Datum         |
+|               |Userfriendly|    0    |    Datum         |
 |               |Water resistance|    |             |
 |3              |Automatic|           |             |
 |               |Portability|         |             |
