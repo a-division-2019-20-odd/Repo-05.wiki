@@ -4,7 +4,9 @@
 1. Ruggedness
 1. User friendly
 1. Water resistance
+
 ## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES
+
 |OBJECTIVES |WIEGHTAGE|
 |-----------|---------|
 |Automatic  |  8   |
