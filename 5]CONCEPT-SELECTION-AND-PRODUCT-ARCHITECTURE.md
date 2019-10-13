@@ -69,7 +69,7 @@
 
 |FUNCTION|COMPONENTS|
 |--------|----------|
-|Gluing |Glue,Servo motor|
+|Switch on the machine|Bluethooth connection|
 |moving|rollers|
 |folding|wooden clamps|
 |pressing|wooden clamp|
