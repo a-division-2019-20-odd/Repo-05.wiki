@@ -63,6 +63,7 @@
 
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
+![FUNCTION TREE](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.jpghttps://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.jpg)
 
 |FUNCTION|COMPONENTS|
 |--------|----------|
