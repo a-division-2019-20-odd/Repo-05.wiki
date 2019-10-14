@@ -69,7 +69,7 @@
 
 |FUNCTION|COMPONENTS|
 |--------|----------|
-|Switch on the machine|Bluethooth connection|
+|Switch on the machine|Bluethooth operated aurduino|
 |moving|rollers|
 |folding|wooden clamps|
 |pressing|wooden clamp|
