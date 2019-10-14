@@ -74,6 +74,7 @@
 |Sides formation | Servo motors,arduino,glue,screws,sensor,dc motors, rollers,wooden clamps|
 |Punching|Punching device|
 |Despence|DC motor,roller,IR sensor,arduino|
+|Switch off the machine|Bluetooth operated arduino|
 
 ***
 ## SYSTEM INTERACTION TABLE
