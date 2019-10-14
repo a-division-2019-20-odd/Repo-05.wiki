@@ -69,12 +69,12 @@
 
 |FUNCTION|COMPONENTS|
 |--------|----------|
-|Switch on the machine|Bluethooth operated aurduino|
-|Insertion of paper|roller,DC motor,arduino|
-|Sides formation | Servo motors,arduino,glue,screws,sensor,dc motors, rollers,wooden clamps|
+|Switch on the machine|Bluethooth operated aurduino board|
+|Insertion of paper|roller,DC motor,arduino board|
+|Sides formation | Servo motors,arduino board,glue,screws,LED,DC motors, rollers,wooden clamps|
 |Punching|Punching device|
-|Despence|DC motor,roller,IR sensor,arduino|
-|Switch off the machine|Bluetooth operated arduino|
+|Despence|DC motor,roller,LED,arduino board|
+|Switch off the machine|Bluetooth operated arduino board|
 
 ***
 ## SYSTEM INTERACTION TABLE
