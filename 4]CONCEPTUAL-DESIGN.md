@@ -43,9 +43,8 @@ Design an automatic,portable paper bag making machine at a cost less than of 300
 ***
 |User action| System behavior|
 |----------------|-----------------|
-|                |indicate the paper is empty|
 |load the paper |accept the paper|
-|              | storing the paper|
+|              | store the paper|
 | wireless command to start the machine|accept the command|
 |command to accept  the paper                |  take a single paper piece|
 |    | sence  the the paper|
