@@ -66,7 +66,7 @@
 
 ***
 ## SUBSYSTEM 1:
-
+![subsystem 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/SUBSYSTEM%201.png)
 ## SUBSYSTEM 2:
 ![SUBSYSTEM 2](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/SUBSYSTEM%202.png)
 ## SUBSYSTEM 3:
