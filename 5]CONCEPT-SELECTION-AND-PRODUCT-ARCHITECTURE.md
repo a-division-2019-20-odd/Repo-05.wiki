@@ -70,12 +70,10 @@
 |FUNCTION|COMPONENTS|
 |--------|----------|
 |Switch on the machine|Bluethooth operated aurduino|
-|Receiving paper|rollers|
-|sides |wooden clamps|
-|pressing|wooden clamp|
-|punching|punching device|
-|indication|IR sensors|
-|despence|rollers|
+|Insertion of paper|roller,DC motor,arduino|
+|Sides formation | Servo motors,arduino,glue,screws,sensor,dc motors, rollers,wooden clamps|
+|Punching|Punching device|
+|Despence|DC motor,roller,IR sensor,arduino|
 
 ***
 ## SYSTEM INTERACTION TABLE
