@@ -81,45 +81,45 @@
 ### INSERSION v/s SIDES FORMATION
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |         Yes               |
+|Material    |         Yes               |
+|Data        |         No                |
   
 
 ### INSERTION v/s PUNCHING
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |           Yes                |
+|Material    |            Yes               |
+|Data        |            No                |
    
 
 ### INSERTION v/s DESPENCING 
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |          Yes                 |
+|Material    |          Yes                 |
+|Data        |          No                  |
  
 
 ### SIDES FORMATION v/s PUNCHING
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |          Yes                 |
+|Material    |           Yes                |
+|Data        |           No                 |
 
 ### SIDES FORMATION v/s DESPENCING
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |         Yes                  |
+|Material    |         Yes                  |
+|Data        |         No                  |
 
 
 ### PUNCHING v/s DESPENCING
 |Interactions|Presence(Yes) or Absent(No)|
 |------------|---------------------------|
-|Energy      |                           |
-|Material    |                           |
-|Data        |                           |
+|Energy      |         Yes                  |
+|Material    |          Yes                 |
+|Data        |         No                  |
