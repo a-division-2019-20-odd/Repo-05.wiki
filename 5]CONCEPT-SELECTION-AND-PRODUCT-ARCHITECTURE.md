@@ -70,8 +70,8 @@
 |FUNCTION|COMPONENTS|
 |--------|----------|
 |Switch on the machine|Bluethooth operated aurduino|
-|moving|rollers|
-|folding|wooden clamps|
+|Receiving paper|rollers|
+|sides |wooden clamps|
 |pressing|wooden clamp|
 |punching|punching device|
 |indication|IR sensors|
