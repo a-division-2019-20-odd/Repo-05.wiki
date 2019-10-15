@@ -72,6 +72,7 @@
 ## SUBSYSTEM 3:
 ![subsystem 3](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/SUBSYSTEM%203.png)
 ## SUBSYSTEM 4:
+![susystem 4](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/subsystem%204.png)
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
 ![function tree](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.jpg)
