@@ -40,7 +40,7 @@
 |               |Portability|   0      |  Datum           |
 |               |Ruggedness|     0     |    Datum         |
 |               |Userfriendly|    0    |    Datum         |
-|3              |Automatic|       -8    |  Some part of the machine is not automatic  |
+|3              |Automatic|       -8    |  Insertion of paper is manual  |
 |               |Portability|   -14      | Since heavy materials used  Machine is not easy to carry   |
 |               |Ruggedness|   6       | Materials used are rough enough |
 |               |Userfriendly|    -5    |As the machine is large it is not easy to use  |
