@@ -3,7 +3,6 @@
 1. Portability
 1. Ruggedness
 1. User friendly
-1. Water resistance
 
 ## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES
 
@@ -13,7 +12,6 @@
 |Portability|  7   |
 |Ruggedness |  6   |
 |User friendly| 5  |
-|Water resistance| 3 |
 
 ***
 
@@ -23,8 +21,7 @@
 |Automatic |     0     |  DATUM    |    -      |           |
 |Portability|    -     |  DATUM    |    --     |           |
 |Ruggedness|     --    |  DATUM    |     +     |           |
-|User friendly|   0    |  DATUM    |     -     |           |
-|Water resistance|     |  DATUM    |           |           |    
+|User friendly|   0    |  DATUM    |     -     |           |    
 |+ Score|        0     |    ---    |     6     |           |
 |- Score|      -19     |     ---   |     -27   |           |
 |Total  |       -19    |     0     |     -21   |           |
@@ -37,24 +34,20 @@
 |---------------|---------|-----------|-------------|
 |1              |Automatic|    0      |    Machine is fully automatic         |
 |               |Portability| -7      | Dimensions of machine are bit large |
-|               |Ruggedness|   -12    | There are some soft material used like fevistick       |
+|               |Ruggedness|   -12    | There are some soft material used like fevistick there is a chance of breaking   |
 |               |Userfriendly|    0   | Less interaction of human required            |
-|               |Water resistance|    |             |
 |2              |Automatic|      0     |   Datum          |
 |               |Portability|   0      |  Datum           |
 |               |Ruggedness|     0     |    Datum         |
 |               |Userfriendly|    0    |    Datum         |
-|               |Water resistance|    |             |
-|3              |Automatic|       -8    |  some part of the machine is not automatic  |
-|               |Portability|   -14      |  Machine is not easy to carry   |
-|               |Ruggedness|   6       | soft materials are not much used  |
+|3              |Automatic|       -8    |  Some part of the machine is not automatic  |
+|               |Portability|   -14      | Since heavy materials used  Machine is not easy to carry   |
+|               |Ruggedness|   6       | Materials used are rough enough |
 |               |Userfriendly|    -5    |As the machine is large it is not easy to use  |
-|               |Water resistance|    |             |
 |4              |Automatic|           |             |
 |               |Portability|         |             |
 |               |Ruggedness|          |             |
 |               |Userfriendly|        |             |
-|               |Water resistance|    |             |
 ***
 
 ## IDENTIFIED LIST OF SUBSYSTEM
