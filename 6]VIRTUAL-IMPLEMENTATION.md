@@ -2,7 +2,7 @@
 ## SUBSYSTEM 1:
 ***
 ## SUBSYSTEM 2:
-![flow chart gluing 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/gluing%20mechanism%20flow%20chart.docx)
+
 ***
 ## SUBSYSTEM 3:
 ***
