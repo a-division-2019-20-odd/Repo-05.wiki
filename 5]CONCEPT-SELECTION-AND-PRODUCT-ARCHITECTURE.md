@@ -73,7 +73,7 @@
 ***
 ## COMPONENT HIERARCHY
 
-
+![COMPONENTS ](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/COMPONENT%20H%20.jpg)
 ***
 ## SYSTEM INTERACTION TABLE
 ### INSERSION v/s SIDES FORMATION
