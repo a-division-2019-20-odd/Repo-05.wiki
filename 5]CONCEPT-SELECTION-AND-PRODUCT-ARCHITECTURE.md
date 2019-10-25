@@ -67,17 +67,12 @@
 ## SUBSYSTEM 4:
 ![susystem 4](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/subsystem%204.png)
 ***
-## FUNCTIONAL TREE V/S COMPONENT HIERARCHY
+## FUNCTIONAL TREE 
 ![function tree](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/FUNCTION%20TREE.jpg)
 
-|FUNCTION|COMPONENTS|
-|--------|----------|
-|Switch on the machine|Bluethooth operated aurduino board|
-|Insertion of paper|roller,DC motor,arduino board|
-|Sides formation | Servo motors,arduino board,glue,screws,LED,DC motors, rollers,wooden clamps|
-|Punching|Punching device|
-|Despence|DC motor,roller,LED,arduino board|
-|Switch off the machine|Bluetooth operated arduino board|
+***
+## COMPONENT HIERARCHY
+
 
 ***
 ## SYSTEM INTERACTION TABLE
