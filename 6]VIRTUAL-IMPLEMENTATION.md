@@ -20,5 +20,5 @@
 ***
 ## SUBSYSTEM 3:
 ***
-## SUBSYSTEM 4:
+## SUBSYSTEM 4:![subsystem 4 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png)
 ***
