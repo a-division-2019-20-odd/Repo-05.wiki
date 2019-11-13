@@ -1,6 +1,6 @@
 # FLOW CHARTS OF SUBSYSTEMS
 ## SUBSYSTEM 1:
-![subsystem 1 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(3).png)
+![subsystem 1 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(7).png)
 ***
 ## SUBSYSTEM 2:
 ![gluing](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/gluing%20mechanism%20flow%20screen.jpg)
