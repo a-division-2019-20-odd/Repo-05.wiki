@@ -22,6 +22,3 @@
 ***
 ## SUBSYSTEM 4:
 ***
-# BILL OF MATERIALS
-| SL NO.|Part name |Material with which it is made up of | Description about part|Quantity required |Fabrication process if needed  |Cost of one part|Total cost |
-|----|------|-----|-------|----|----|---|---|
