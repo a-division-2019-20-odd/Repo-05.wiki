@@ -20,5 +20,6 @@
 ***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/circuit%20diagram.png)
 ## SUBSYSTEM 3:
 ***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20circuit%20diagram.png)
-## SUBSYSTEM 4:![subsystem 4 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png)
-***
+## SUBSYSTEM 4:
+***![subsystem 4 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png)
+
