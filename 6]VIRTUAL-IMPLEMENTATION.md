@@ -64,7 +64,7 @@
 ***
 ![CIRCUIT des](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png)
 ***
-## PAPAER BAG MAKING MACHINE COMPLETE CIRCUIT DIAGRAM
+## PAPER BAG MAKING MACHINE COMPLETE CIRCUIT DIAGRAM
 ![full circuit](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/circuit%20full.jpg)
 
 ***
