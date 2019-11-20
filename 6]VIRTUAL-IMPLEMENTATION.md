@@ -12,6 +12,10 @@
 ## 3)PUNCHING
 ![3d 3](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3D%203.jpg)
 
+***
+## 4)DISPENSION
+![3d 4](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3D%204.jpg)
+
 # FLOW CHARTS OF SUBSYSTEMS
 ## SUBSYSTEM 1:
 ![subsystem 1 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(7).png)
