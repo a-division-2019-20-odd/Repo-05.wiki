@@ -8,6 +8,9 @@
 ## 2)GLUING AND FOLDING
 ![3D 2](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3%20D%202.jpg)
 
+***
+## 3)PUNCHING
+![3d 3](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3D%203.jpg)
 
 # FLOW CHARTS OF SUBSYSTEMS
 ## SUBSYSTEM 1:
