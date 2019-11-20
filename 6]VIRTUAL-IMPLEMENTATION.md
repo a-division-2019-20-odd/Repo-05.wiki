@@ -49,7 +49,8 @@
 ## INSERTION:![subsystem 1 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(4).png)
 ***
 ## GLUING AND FOLDING:
-***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/circuit%20diagram.png)
+***
+![CIRCUIT GLU](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/C%20GLUI.jpg)
 
 ***
 
