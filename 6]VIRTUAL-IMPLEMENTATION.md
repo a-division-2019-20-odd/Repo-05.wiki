@@ -1,7 +1,8 @@
 # 3D MODELS
 
 ***
-
+## 1)INSERTION 
+![3D 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3D%201.jpg)
 
 
 
