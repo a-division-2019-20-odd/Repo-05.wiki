@@ -1,4 +1,4 @@
-# 3D MODELS
+# 3D MODELS OF SUBSYSTEM
 
 ***
 ## 1)INSERTION 
@@ -20,28 +20,46 @@
 ## PAPER BAG MAKING MACHINE
 ![final 3d](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/final.jpg)
 
+***
+
+
 # FLOW CHARTS OF SUBSYSTEMS
-## SUBSYSTEM 1:
+
+***
+
+## INSERTION :
 ![subsystem 1 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(7).png)
 ***
-## SUBSYSTEM 2:
+## GLUING :
 ![glue](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/last%20guing.jpg)
 
 ***
+## FOLDING :
 ![fold](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/punch%20last.jpg)
 ***
-## SUBSYSTEM 3:
+## PUNCHING:
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh.docx)
 ***
-## SUBSYSTEM 4:![subsystem 4 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(8).png)
+## DISPENSION:![subsystem 4 flow chart](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(8).png)
 ***
 # CIRCUIT DIAGRAMS
-## SUBSYSTEM 1:![subsystem 1 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(4).png)
+
 ***
-## SUBSYSTEM 2:
+
+## INSERTION:![subsystem 1 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(4).png)
+***
+## GLUING AND FOLDING:
 ***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/circuit%20diagram.png)
-## SUBSYSTEM 3:
+
+***
+
+## PUNCHING:
 ***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20circuit%20diagram.png)
-## SUBSYSTEM 4:
-***![subsystem 4 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png)
+
+***
+
+## DISPENSION:
+***![subsystem 4 circuit diagram](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/Screenshot%20(9).png
+***
+
 
