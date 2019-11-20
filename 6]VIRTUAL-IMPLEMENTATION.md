@@ -4,6 +4,9 @@
 ## 1)INSERTION 
 ![3D 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3D%201.jpg)
 
+***
+## 2)GLUING AND FOLDING
+![3D 2](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/3%20D%202.jpg)
 
 
 # FLOW CHARTS OF SUBSYSTEMS
