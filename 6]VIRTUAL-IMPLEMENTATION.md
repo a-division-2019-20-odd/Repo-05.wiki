@@ -55,7 +55,8 @@
 ***
 
 ## PUNCHING:
-***![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh%20circuit%20diagram.png)
+***
+![circuit sou](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sou%20.jpg)
 
 ***
 
