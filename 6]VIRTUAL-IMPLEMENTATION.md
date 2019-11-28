@@ -68,4 +68,9 @@
 ![full circuit](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/circuit%20full.jpg)
 
 ***
+# MOTOR SIZING
+
+***
+# BATTERY SIZING
+
 
