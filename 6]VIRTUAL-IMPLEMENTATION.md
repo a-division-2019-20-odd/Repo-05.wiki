@@ -75,3 +75,7 @@
 # BATTERY SIZING
 
 ![BATTERY SIZE](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/WhatsApp%20Image%202019-11-28%20at%2011.46.21%20AM.jpeg)
+
+***
+
+# BILL OF MATERIAL
