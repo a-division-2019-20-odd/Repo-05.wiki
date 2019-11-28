@@ -69,6 +69,7 @@
 
 ***
 # MOTOR SIZING
+![motor size 1](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/WhatsApp%20Image%202019-11-28%20at%2011.47.20%20AM.jpeg)
 ![MOTOR SIZE 2](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/WhatsApp%20Image%202019-11-28%20at%2011.46.29%20AM.jpeg)
 ***
 # BATTERY SIZING
