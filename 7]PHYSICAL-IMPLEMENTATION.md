@@ -1,16 +1,16 @@
-# A] SUBSYSTEM NAME:INSERTION
+## A] SUBSYSTEM NAME:INSERTION
 
 ***
 
-# B]FABRICATION PLAN
+##  B]FABRICATION PLAN
 
 ***
 
-# C]INTERACTION ASPECT DETAILS
+##  C]INTERACTION ASPECT DETAILS
 
 ***
 
-# D]PROGRAM
+## D]PROGRAM
 * void setup() {
 *   // put your setup code here, to run once:
 * pinMode(4,OUTPUT);
@@ -31,7 +31,7 @@
 
 ***
 
-# E]BUILT SUBSYSTEM IMAGE
+## # E]BUILT SUBSYSTEM IMAGE
 
 
 ***
