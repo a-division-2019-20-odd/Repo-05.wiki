@@ -52,3 +52,7 @@ After the insertion of paper the paper moves to gluing section.Gluing on the pap
 |Energy      |         Yes               |
 |Material    |         Yes               |
 |Data        |         No                |
+
+***
+
+## D]PROGRAM
