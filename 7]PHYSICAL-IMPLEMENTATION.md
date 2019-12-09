@@ -56,27 +56,27 @@ After the insertion of paper the paper moves to gluing section.Gluing on the pap
 ***
 
 ## D]PROGRAM
-void setup() {
-  // put your setup code here, to run once:
-pinMode(6,OUTPUT);
-pinMode(7,OUTPUT);
-}
+* void setup() {
+*   // put your setup code here, to run once:
+* pinMode(6,OUTPUT);
+* pinMode(7,OUTPUT);
+* }
 
-void loop() {
-  // put your main code here, to run repeatedly:
-digitalWrite(6,LOW);
-digitalWrite(7,HIGH);
-delay(1000);
-digitalWrite(6,LOW);
-digitalWrite(7,LOW);
-delay(5000);
-digitalWrite(6,HIGH);
-digitalWrite(7,LOW);
-delay(1000);
-digitalWrite(6,LOW);
-digitalWrite(7,LOW);
-delay(1000);
-}
+* void loop() {
+*   // put your main code here, to run repeatedly:
+* digitalWrite(6,LOW);
+* digitalWrite(7,HIGH);
+* delay(1000);
+* digitalWrite(6,LOW);
+* digitalWrite(7,LOW);
+* delay(5000);
+* digitalWrite(6,HIGH);
+* digitalWrite(7,LOW);
+* delay(1000);
+* digitalWrite(6,LOW);
+* digitalWrite(7,LOW);
+* delay(1000);
+* }
 
 ***
 
@@ -98,27 +98,27 @@ delay(1000);
 
 ***
 ## D]PROGRAM
-void setup() {
-  // put your setup code here, to run once:
-pinMode(8,OUTPUT);
-pinMode(9,OUTPUT);
-}
+* void setup() {
+*   // put your setup code here, to run once:
+* pinMode(8,OUTPUT);
+* pinMode(9,OUTPUT);
+* }
 
-void loop() {
-  // put your main code here, to run repeatedly:
-digitalWrite(8,LOW); 
-  digitalWrite(9,HIGH);
-  delay(4000);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  delay(1000);
-  digitalWrite(8,HIGH);
-  digitalWrite(9,LOW);
-  delay(4000);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  delay(10000);
-}
+* void loop() {
+*   // put your main code here, to run repeatedly:
+* digitalWrite(8,LOW); 
+*   digitalWrite(9,HIGH);
+*   delay(4000);
+*   digitalWrite(8,LOW);
+*   digitalWrite(9,LOW);
+*   delay(1000);
+*   digitalWrite(8,HIGH);
+*   digitalWrite(9,LOW);
+*   delay(4000);
+*   digitalWrite(8,LOW);
+*   digitalWrite(9,LOW);
+*   delay(10000);
+* }
 
 ***
 ## E]BUILT SUBSYSTEM
