@@ -1,3 +1,5 @@
+# SPRINT 1
+
 ## A] SUBSYSTEM NAME:INSERTION
 
 ***
@@ -31,7 +33,17 @@
 
 ***
 
-## # E]BUILT SUBSYSTEM IMAGE
+## E]BUILT SUBSYSTEM IMAGE
 
 
 ***
+# SPRINT 2
+
+##A] SUBSYSTEM NAME:GLUING AND FOLDING
+
+***
+## B]FABRICATION PLAN
+After the insertion of paper the paper moves to gluing section.Gluing on the paper is done by flow of diluted glue which flows under the action of gravity.To stop the glue we have placed the placed the servo motor which rotates 0 to 90 degree after certain delay. Next to gluing section their is a folding mechanism for this we have used foam sheet as a plank and aluminium hollow rod as a connector between  dc motor and plank.After certain delay palnk rotates clockwise for 1 second and stops 1 second. after rotates 1 second anticlock wise and stops.Thus gluing and folding of paper is done.
+
+***
+## C]INTERACTION ASPECT DETAILS
