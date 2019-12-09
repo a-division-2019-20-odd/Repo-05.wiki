@@ -18,13 +18,13 @@
 ## PUGH CHART
 |OBJECTIVES|DESIGN NO.1|DESIGN NO.2|DESIGN NO.3|DESIGN NO.4|
 |----------|-----------|-----------|-----------|-----------|
-|Automatic |     0     |  DATUM    |    -      |           |
-|Portability|    -     |  DATUM    |    --     |           |
-|Ruggedness|     --    |  DATUM    |     +     |           |
-|User friendly|   0    |  DATUM    |     -     |           |    
-|+ Score|        0     |    ---    |     6     |           |
-|- Score|      -19     |     ---   |     -27   |           |
-|Total  |       -19    |     0     |     -21   |           |
+|Automatic |     0     |  DATUM    |    -      |     --     |
+|Portability|    -     |  DATUM    |    --     |  -         |
+|Ruggedness|     --    |  DATUM    |     +     |   -        |
+|User friendly|   0    |  DATUM    |     -     |    --       |    
+|+ Score|        0     |    ---    |     6     |     0      |
+|- Score|      -19     |     ---   |     -27   |    -39       |
+|Total  |       -19    |     0     |     -21   |    -39       |
 ### The best concept selected is Design 2
 ![](https://github.com/a-division-2019-20-odd/Repo-05/blob/master/sourabh_desigh2%5B1%5D.jpg)
 
@@ -44,10 +44,10 @@
 |               |Portability|   -14      | Since heavy materials used  Machine is not easy to carry   |
 |               |Ruggedness|   6       | Materials used are rough enough |
 |               |Userfriendly|    -5    |As the machine is large it is not easy to use  |
-|4              |Automatic|           |             |
-|               |Portability|         |             |
-|               |Ruggedness|          |             |
-|               |Userfriendly|        |             |
+|4              |Automatic|     -16     |     Semi automatic        |
+|               |Portability|    -7     |     it is heavy so not is to carry        |
+|               |Ruggedness|     -6     |       it is made  up of soft materials so it is not so rough      |
+|               |Userfriendly|   -10     |    human interaction required more         |
 ***
 
 ## IDENTIFIED LIST OF SUBSYSTEM
