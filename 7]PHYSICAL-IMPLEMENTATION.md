@@ -47,3 +47,8 @@ After the insertion of paper the paper moves to gluing section.Gluing on the pap
 
 ***
 ## C]INTERACTION ASPECT DETAILS
+|Interactions|Presence(Yes) or Absent(No)|
+|------------|---------------------------|
+|Energy      |         Yes               |
+|Material    |         Yes               |
+|Data        |         No                |
