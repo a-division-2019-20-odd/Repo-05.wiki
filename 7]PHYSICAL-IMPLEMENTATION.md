@@ -168,7 +168,7 @@ After the insertion of paper the paper moves to gluing section.Gluing on the pap
 *   delay(5000);
 *   digitalWrite(10,LOW);
 *   digitalWrite(11,LOW);
-*   delay(1000);
+*   delay(10000);
 * }
 * }
 
